@@ -8,4 +8,4 @@ Disallow: /login.html
 Disallow: /dashboard.html
 Disallow: /.netlify/
 
-Sitemap: https://trajectiq.co/sitemap.xml
+Sitemap: https://trajectiq.delmanuelcruz.com/sitemap.xml
