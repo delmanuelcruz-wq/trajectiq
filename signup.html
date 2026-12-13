@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- ── SEO (internal auth page — noindex) ─────────────────────────────── -->
+<title>Create Your Account | TrajectIQ™ by Fustech Consulting</title>
+<meta name="description" content="Create your TrajectIQ™ account to access your career intelligence snapshot, Pro tools, and step-by-step action plan.">
+<link rel="canonical" href="https://trajectiq.co/signup.html">
+<meta name="robots" content="noindex, nofollow">
+<!-- ──────────────────────────────────────────────────────────────────── -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&display=swap" rel="stylesheet">
+<style>
+/* WCAG 2.1 AA — Skip to main content (visually hidden until keyboard-focused) */
+.skip-to-main{position:absolute;top:-100px;left:8px;background:#C8198A;color:#fff;padding:10px 16px;border-radius:8px;font-weight:700;text-decoration:none;z-index:99999;font-family:'DM Sans',sans-serif;font-size:14px}
+.skip-to-main:focus{top:8px;outline:3px solid #fff;outline-offset:2px}
+/* WCAG focus indicator — make focus rings visible everywhere */
+:focus-visible{outline:3px solid #C8198A;outline-offset:2px;border-radius:4px}
+/* Screen-reader-only utility */
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+:root{
+ --purple:#7D2AB8;--purple-d:#6a23a0;--purple-light:rgba(125,42,184,0.12);
+ --magenta:#C8198A;--magenta-d:#A01473;--magenta-light:rgba(200,25,138,0.10);
+ --orange:#E8440E;
+ --gradient:linear-gradient(135deg,#7D2AB8 0%,#C8198A 55%,#E8440E 100%);
+ --navy:#120C1E;--navy-mid:#1C1430;--navy-deep:#0A0613;
+ --white:#fff;--bg:#FAF8FF;--border:#E4D8F8;
+ --text:#1A1230;--muted:#5C5270;--light-txt:#9A90B5;--green:#10b981;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--navy);color:#fff;min-height:100vh;background-image:radial-gradient(circle at 12% 8%,rgba(125,42,184,0.28),transparent 55%),radial-gradient(circle at 88% 90%,rgba(200,25,138,0.22),transparent 55%),linear-gradient(180deg,#120C1E 0%,#1A0F2E 100%)}
+h1,h2,h3{font-family:'DM Serif Display',serif;line-height:1.15}
+a{text-decoration:none;color:inherit}
+button{cursor:pointer;border:none;outline:none;font-family:'DM Sans',sans-serif}
+input{font-family:'DM Sans',sans-serif}
+
+/* Top nav (shared across all pages) */
+.top-nav{position:sticky;top:0;z-index:100;background:rgba(10,6,19,0.85);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);padding:14px 28px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,0.06)}
+.top-nav-brand{display:flex;align-items:center;cursor:pointer}
+.top-nav-brand .brand{font-size:20px;color:#fff;letter-spacing:-0.3px;font-family:'DM Serif Display',serif}
+.top-nav-brand .brand span{background:var(--gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.top-nav-links{display:flex;align-items:center;gap:6px}
+.top-nav-links a{font-size:13px;font-weight:500;color:rgba(255,255,255,0.65);padding:8px 14px;border-radius:8px;cursor:pointer;transition:all 0.2s}
+.top-nav-links a:hover{color:#fff;background:rgba(255,255,255,0.06)}
+.top-nav-links a.active{color:#fff;background:rgba(200,25,138,0.18)}
+.top-nav-cta{display:inline-flex;align-items:center;gap:6px;background:var(--gradient);color:#fff;font-size:13px;font-weight:700;padding:9px 18px;border-radius:8px;cursor:pointer;border:none;font-family:'DM Sans',sans-serif}
+.top-nav-cta:hover{opacity:0.92;transform:translateY(-1px);box-shadow:0 4px 18px rgba(200,25,138,0.4)}
+/* Mobile nav — keep all links visible by horizontal-scrolling instead of hiding.
+   User-test caught that About / FAQ / Log In were vanishing at portrait widths. */
+@media(max-width:680px){
+  .top-nav{flex-wrap:wrap;gap:8px;padding:10px 12px}
+  .top-nav-links{display:flex !important;flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;width:100%;order:3;padding-bottom:4px;scrollbar-width:thin}
+  .top-nav-links::-webkit-scrollbar{height:3px}
+  .top-nav-links::-webkit-scrollbar-thumb{background:rgba(200,25,138,0.5);border-radius:2px}
+  .top-nav-links a{flex-shrink:0;padding:6px 12px;font-size:12.5px;white-space:nowrap}
+  .top-nav-cta{padding:7px 14px;font-size:12px;flex-shrink:0}
+  .top-nav-brand{flex:1;min-width:0}
+  .top-nav-brand .brand{font-size:17px}
+}
+@media(max-width:680px){.top-nav{padding:10px 14px}.top-nav-links a{padding:6px 10px;font-size:12px}.top-nav-cta{padding:7px 12px;font-size:12px}.top-nav-brand .brand{font-size:17px}}
+
+/* Beta banner */
+.beta-banner{background:linear-gradient(90deg,rgba(125,42,184,0.18),rgba(200,25,138,0.18));border-bottom:1px solid rgba(200,25,138,0.3);color:#fff;text-align:center;padding:10px 20px;font-size:.85rem;font-weight:500}
+.beta-banner strong{color:#fff;background:var(--gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 28px;border-radius:10px;font-size:15px;font-weight:700;transition:all .2s;cursor:pointer;border:none;font-family:'DM Sans',sans-serif}
+.btn-gradient{background:var(--gradient);color:#fff}
+.btn-gradient:hover{opacity:.92;transform:translateY(-1px);box-shadow:0 8px 28px rgba(200,25,138,0.45)}
+.btn-outline{background:transparent;border:1.5px solid rgba(255,255,255,0.25);color:rgba(255,255,255,0.85)}
+.btn-outline:hover{border-color:#C8198A;color:#fff;background:rgba(200,25,138,0.1)}
+.btn-dark{background:#0A0613;color:#fff;border:1px solid rgba(255,255,255,0.15)}
+.btn-dark:hover{background:#120C1E;border-color:#C8198A}
+
+/* Forms */
+.form-wrap{max-width:440px;margin:0 auto;padding:48px 24px}
+.form-card{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.1);border-radius:18px;padding:36px 32px;backdrop-filter:blur(12px)}
+.form-card h1{font-size:1.9rem;color:#fff;margin-bottom:.4rem;letter-spacing:-.4px}
+.form-card .form-sub{color:rgba(255,255,255,0.6);font-size:.95rem;margin-bottom:1.8rem;line-height:1.6}
+.form-group{margin-bottom:1.1rem}
+.form-label{display:block;font-size:.8rem;font-weight:600;color:rgba(255,255,255,0.75);margin-bottom:.45rem;letter-spacing:.3px}
+.form-input{width:100%;padding:.85rem 1rem;background:rgba(255,255,255,0.05);border:1.5px solid rgba(255,255,255,0.12);border-radius:9px;color:#fff;font-size:.95rem;outline:none;transition:border-color .2s,background .2s}
+.form-input:focus{border-color:#C8198A;background:rgba(255,255,255,0.08)}
+.form-input::placeholder{color:rgba(255,255,255,0.55)}
+.form-error{background:rgba(232,68,14,0.15);border:1px solid rgba(232,68,14,0.4);color:#FFB098;padding:10px 14px;border-radius:8px;font-size:.85rem;margin-bottom:1rem;display:none}
+.form-error.show{display:block}
+.form-foot{text-align:center;margin-top:1.4rem;font-size:.85rem;color:rgba(255,255,255,0.72)}
+.form-foot a{color:#C8198A;font-weight:600;cursor:pointer}
+.form-foot a:hover{color:#E8440E}
+
+/* Plan banner (signup) */
+.plan-banner{background:var(--gradient);border-radius:12px;padding:14px 18px;margin-bottom:1.4rem;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.plan-banner-label{color:rgba(255,255,255,0.85);font-size:.72rem;font-weight:700;letter-spacing:1.5px;text-transform:uppercase}
+.plan-banner-name{color:#fff;font-size:1.05rem;font-weight:700;font-family:'DM Serif Display',serif}
+.plan-banner-price{color:#fff;font-size:1.4rem;font-weight:700;font-family:'DM Serif Display',serif}
+.plan-banner-price small{font-size:.7rem;font-weight:500;opacity:.85}
+
+/* Tier badges */
+.tier-badge{display:inline-block;padding:3px 9px;border-radius:999px;font-size:9px;font-weight:800;letter-spacing:1px;text-transform:uppercase;line-height:1.4}
+.tier-badge.free{background:#d1fae5;color:#065f46}
+.tier-badge.pro{background:var(--gradient);color:#fff}
+.tier-badge.elite{background:linear-gradient(135deg,#C8198A 0%,#E8440E 100%);color:#fff}
+
+/* Footer */
+.site-footer{background:#0A0613;padding:40px 24px 24px;border-top:1px solid rgba(255,255,255,0.06);margin-top:60px}
+.footer-inner{max-width:1080px;margin:0 auto;text-align:center;color:rgba(255,255,255,0.72);font-size:.85rem}
+.footer-brand{font-family:'DM Serif Display',serif;font-size:1.3rem;color:#fff;margin-bottom:.4rem}
+.footer-brand span{background:var(--gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.footer-links{display:flex;justify-content:center;gap:24px;flex-wrap:wrap;margin:18px 0}
+.footer-links a{color:rgba(255,255,255,0.6);font-size:.85rem;cursor:pointer}
+.footer-links a:hover{color:#C8198A}
+.footer-bottom{padding-top:18px;border-top:1px solid rgba(255,255,255,0.06);font-size:.72rem;color:rgba(255,255,255,0.7)}
+
+</style>
+
+<!-- Google Analytics 4 — replace G-L755LHC6W8 with your real GA4 Measurement ID -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L755LHC6W8"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L755LHC6W8', { anonymize_ip: true });
+</script>
+</head>
+<body>
+<a href="#main-content" class="skip-to-main">Skip to main content</a>
+
+
+<nav class="top-nav">
+ <div class="top-nav-brand" onclick="location.href='index.html'">
+  <a class='brand-link' href='/' style='text-decoration:none;color:inherit;display:inline-block'><div class="brand">TrajectIQ<span>™</span></div></a>
+ </div>
+ <div class="top-nav-links">
+  <a href='/'>Home</a>
+  <a href='/platform'>Platform</a>
+  <a href='/platform#tab-app'>Career Analyzer</a>
+  <a href='/platform#tab-gap_analysis'>Gap Analysis</a>
+  <a href='/pricing'>Pricing</a>
+  <a href='/platform#tab-about'>About</a>
+  <a href='/sample-report'>Sample Report</a>
+  <a href='/contact'>Contact</a>
+  <a href='/login'>Log In</a>
+ </div>
+ <button class="top-nav-cta" onclick="location.href='index.html#start'">Start Free →</button>
+</nav>
+
+<main id="main-content" tabindex="-1" style="max-width:560px;margin:0 auto;padding:110px 24px 80px;text-align:center">
+  <div style="display:inline-block;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:#f0abda;border:1px solid rgba(200,25,138,0.45);border-radius:999px;padding:6px 14px;margin-bottom:22px">Member accounts</div>
+  <h1 style="font-size:clamp(2rem,6vw,2.8rem);margin-bottom:16px">We're rebuilding member accounts.</h1>
+  <p style="color:rgba(255,255,255,0.72);font-size:1.05rem;line-height:1.65;margin-bottom:30px">Sign-in and new accounts are paused for now. The free Career Clarity Assessment still works. Take it any time and get your career type and next three moves in under 5 minutes.</p>
+  <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+    <a href="/#start" style="background:linear-gradient(135deg,#7D2AB8 0%,#C8198A 55%,#E8440E 100%);color:#fff;text-decoration:none;font-weight:700;padding:13px 22px;border-radius:10px">Take the free assessment →</a>
+    <a href="/contact" style="color:#fff;text-decoration:none;font-weight:600;padding:13px 22px;border-radius:10px;border:1px solid rgba(255,255,255,0.25)">Contact us</a>
+  </div>
+</main>
+</body>
+</html>

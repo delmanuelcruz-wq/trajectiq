@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <!-- Brand gradient (matches --gradient token in v26) -->
+    <linearGradient id="brandGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7D2AB8"/>
+      <stop offset="55%" stop-color="#C8198A"/>
+      <stop offset="100%" stop-color="#E8440E"/>
+    </linearGradient>
+    <!-- Soft purple radial glow (top-left) -->
+    <radialGradient id="glowTL" cx="15%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#7D2AB8" stop-opacity="0.40"/>
+      <stop offset="100%" stop-color="#7D2AB8" stop-opacity="0"/>
+    </radialGradient>
+    <!-- Soft magenta radial glow (bottom-right) -->
+    <radialGradient id="glowBR" cx="85%" cy="85%" r="55%">
+      <stop offset="0%" stop-color="#C8198A" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#C8198A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Navy base -->
+  <rect width="1200" height="630" fill="#120C1E"/>
+
+  <!-- Subtle vertical fade for depth -->
+  <rect width="1200" height="630" fill="url(#glowTL)"/>
+  <rect width="1200" height="630" fill="url(#glowBR)"/>
+
+  <!-- Eyebrow / category -->
+  <text x="600" y="195" text-anchor="middle"
+        font-family="'DM Sans', system-ui, sans-serif"
+        font-size="22" font-weight="700"
+        fill="#C8198A" letter-spacing="6">
+    CAREER INTELLIGENCE
+  </text>
+
+  <!-- Brand wordmark -->
+  <text x="600" y="320" text-anchor="middle"
+        font-family="'DM Serif Display', Georgia, serif"
+        font-size="110" font-weight="400"
+        fill="#FFFFFF" letter-spacing="-2">
+    TrajectIQ<tspan fill="url(#brandGradient)">™</tspan>
+  </text>
+
+  <!-- Tagline -->
+  <text x="600" y="400" text-anchor="middle"
+        font-family="'DM Serif Display', Georgia, serif"
+        font-size="40" font-style="italic"
+        fill="rgba(255,255,255,0.78)">
+    Find out which career type you actually are.
+  </text>
+
+  <!-- Footer chip / proof point -->
+  <g transform="translate(600, 510)">
+    <rect x="-220" y="-30" width="440" height="60" rx="30" ry="30"
+          fill="rgba(255,255,255,0.06)" stroke="rgba(200,25,138,0.35)" stroke-width="1.5"/>
+    <text x="0" y="6" text-anchor="middle"
+          font-family="'DM Sans', system-ui, sans-serif"
+          font-size="20" font-weight="600"
+          fill="rgba(255,255,255,0.85)" letter-spacing="0.5">
+      10 questions · 5 minutes · 100% free
+    </text>
+  </g>
+
+  <!-- Bottom-right brand line -->
+  <text x="1150" y="600" text-anchor="end"
+        font-family="'DM Sans', system-ui, sans-serif"
+        font-size="14" font-weight="500"
+        fill="rgba(255,255,255,0.4)" letter-spacing="2">
+    FUSTECH CONSULTING
+  </text>
+</svg>

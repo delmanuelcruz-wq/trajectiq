@@ -1,0 +1,11 @@
+# TrajectIQ™ — robots.txt
+# Allow crawlers on every public marketing page, disallow gated/auth pages.
+
+User-agent: *
+Allow: /
+Disallow: /signup.html
+Disallow: /login.html
+Disallow: /dashboard.html
+Disallow: /.netlify/
+
+Sitemap: https://trajectiq.co/sitemap.xml

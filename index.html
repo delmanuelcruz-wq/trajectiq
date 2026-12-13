@@ -1,0 +1,2132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- ── SEO ─────────────────────────────────────────────────────────────── -->
+<title>Free Career Assessment — Find Your Career Type | TrajectIQ™</title>
+<meta name="description" content="Free 10-question career assessment. Discover your career identity type — Explorer, Builder, Pivot, Accelerator, or Realigner — and get your next 3 moves in under 5 minutes.">
+<link rel="canonical" href="https://trajectiq.co/">
+<!-- Open Graph (Facebook, LinkedIn, Slack, iMessage) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TrajectIQ™">
+<meta property="og:url" content="https://trajectiq.co/">
+<meta property="og:title" content="Free Career Assessment — Find Your Career Type | TrajectIQ™">
+<meta property="og:description" content="Not sure why your job search isn't working? Take the free TrajectIQ™ assessment. Discover your career type and get your next 3 moves in under 5 minutes.">
+<meta property="og:image" content="https://trajectiq.co/og-image.png">
+<meta property="og:locale" content="en_US">
+<!-- Twitter / X Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free Career Assessment — Find Your Career Type | TrajectIQ™">
+<meta name="twitter:description" content="Discover your career identity type and get your next 3 moves. Free. 10 questions. Under 5 minutes.">
+<meta name="twitter:image" content="https://trajectiq.co/og-image.png">
+<!-- ──────────────────────────────────────────────────────────────────── -->
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+<style>
+/* WCAG 2.1 AA — Skip to main content (visually hidden until keyboard-focused) */
+.skip-to-main{position:absolute;top:-100px;left:8px;background:#C8198A;color:#fff;padding:10px 16px;border-radius:8px;font-weight:700;text-decoration:none;z-index:99999;font-family:'DM Sans',sans-serif;font-size:14px}
+.skip-to-main:focus{top:8px;outline:3px solid #fff;outline-offset:2px}
+/* WCAG focus indicator — make focus rings visible everywhere */
+:focus-visible{outline:3px solid #C8198A;outline-offset:2px;border-radius:4px}
+/* Screen-reader-only utility */
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+:root{
+ --purple:#7B2D8E;--purple-d:#6520a0;--purple-light:rgba(123,45,142,0.12);
+ --magenta:#C8198A;--magenta-light:rgba(200,25,138,0.10);
+ --orange:#F05528;
+ --gradient:linear-gradient(135deg,#7B2D8E 0%,#C8198A 52%,#F05528 100%);
+ --navy:#120C1E;--navy-mid:#1C1430;
+ --amber:#C8198A;--amber-d:#a8147a;--amber-light:rgba(200,25,138,0.12);
+ --teal:#C8198A;--teal-light:rgba(200,25,138,0.08);
+ --white:#fff;--bg:#FAF8FF;--border:#E4D8F8;
+ --text:#1A1230;--muted:#5C5270;--light-txt:#9A90B5;--green:#10b981;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+/* overflow-x:hidden on <body>
+<a href="#main-content" class="skip-to-main">Skip to main content</a> was breaking Safari's scroll handling (perceived as
+   "scroll inversion" by the user). Moved horizontal-overflow control to html with
+   overflow-x:clip — modern equivalent that doesn't interfere with scroll-position
+   calculations on the body. */
+html{overflow-x:clip}
+body{font-family:'DM Sans',sans-serif;background:#120C1E;color:#fff;background-image:radial-gradient(circle at 12% 8%,rgba(125,42,184,0.28),transparent 55%),radial-gradient(circle at 88% 90%,rgba(200,25,138,0.22),transparent 55%),linear-gradient(180deg,#120C1E 0%,#1A0F2E 100%);line-height:1.6;min-height:100vh}
+h1,h2,h3,h4{font-family:'DM Serif Display',serif;line-height:1.15}
+button{cursor:pointer;border:none;outline:none;font-family:'DM Sans',sans-serif}
+a{text-decoration:none;color:inherit}
+
+.screen{display:none;min-height:100vh;animation:fadeUp 0.35s ease both}
+.screen.active{display:block}
+@keyframes fadeUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+
+/* Brand */
+.brand{font-family:'DM Serif Display',serif;font-size:22px;color:var(--white);letter-spacing:-0.3px}
+.brand span{background:var(--gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.brand-sub{font-size:10px;color:rgba(255,255,255,0.7);font-weight:500;letter-spacing:1.5px;text-transform:uppercase;margin-top:2px}
+.back-fustech{font-size:12px;color:rgba(255,255,255,0.5);transition:color 0.2s}
+.back-fustech:hover{color:var(--magenta)}
+
+/* WELCOME */
+#screen-welcome{background:var(--navy);color:var(--white);position:relative;overflow:hidden}#screen-welcome::before{content:'';position:absolute;top:-200px;left:-150px;width:600px;height:600px;background:radial-gradient(circle,rgba(125,42,184,0.35) 0%,transparent 65%);pointer-events:none;z-index:0}#screen-welcome::after{content:'';position:absolute;bottom:-200px;right:-150px;width:550px;height:550px;background:radial-gradient(circle,rgba(200,25,138,0.28) 0%,transparent 65%);pointer-events:none;z-index:0}.w-body{position:relative;z-index:2}
+.w-nav{padding:20px 32px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,0.06)}
+.w-body{max-width:760px;margin:0 auto;padding:72px 32px 64px;text-align:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;background:rgba(245,158,11,0.12);border:1px solid rgba(245,158,11,0.3);border-radius:999px;padding:6px 18px;font-size:11px;font-weight:600;color:var(--amber);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:28px}
+.w-body h1{font-size:clamp(36px,5vw,58px);color:var(--white);margin-bottom:20px;letter-spacing:-1px}
+.w-body h1 em{color:var(--amber);font-style:italic}
+.w-sub{font-size:17px;color:rgba(255,255,255,0.6);max-width:520px;margin:0 auto 48px;line-height:1.7}
+.type-chips{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-bottom:52px}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:9px 18px;border-radius:999px;border:1.5px solid rgba(255,255,255,0.15);font-size:13px;font-weight:500;color:rgba(255,255,255,0.75);transition:all 0.2s}
+.chip:hover{border-color:var(--amber);color:var(--amber)}
+.chip-dot{width:6px;height:6px;border-radius:50%;background:var(--amber);opacity:0.7}
+.expect{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:52px;text-align:left}
+.expect-item{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:12px;padding:22px}
+.expect-num{font-family:'DM Serif Display',serif;font-size:28px;background:var(--gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:8px;line-height:1}
+.expect-item p{font-size:13px;color:rgba(255,255,255,0.6);line-height:1.6}
+.btn-start{display:inline-flex;align-items:center;gap:10px;background:var(--gradient);color:#fff;font-size:17px;font-weight:700;padding:18px 40px;border-radius:10px;transition:all 0.2s;letter-spacing:-0.2px;box-shadow:0 4px 24px rgba(200,25,138,0.38)}
+.btn-start:hover{opacity:0.9;transform:translateY(-2px);box-shadow:0 8px 36px rgba(200,25,138,0.55)}
+.btn-start svg{transition:transform 0.2s}
+.btn-start:hover svg{transform:translateX(4px)}
+
+/* QUESTIONS */
+.q-header{position:sticky;top:0;z-index:50;background:var(--navy)}
+.q-top{display:flex;align-items:center;justify-content:space-between;padding:14px 32px}
+.q-progress{height:4px;background:rgba(255,255,255,0.08)}
+.q-bar{height:100%;background:var(--gradient);transition:width 0.4s ease}
+.q-counter{font-size:12px;color:rgba(255,255,255,0.5);font-weight:500;letter-spacing:0.5px}
+.q-body{max-width:640px;margin:0 auto;padding:52px 24px 40px}
+.q-card{background:var(--white);border:1.5px solid var(--border);border-radius:20px;padding:40px;margin-bottom:20px;box-shadow:0 4px 24px rgba(15,23,42,0.06)}
+.q-label{font-size:11px;font-weight:700;background:var(--gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;text-transform:uppercase;letter-spacing:1.5px;margin-bottom:12px}
+.q-text{font-size:clamp(20px,3vw,26px);color:var(--navy);margin-bottom:8px;letter-spacing:-0.3px;line-height:1.3}
+.q-hint{font-size:14px;color:var(--muted);font-style:italic;margin-bottom:28px}
+.options{display:flex;flex-direction:column;gap:10px}
+.opt{display:flex;align-items:center;gap:14px;padding:14px 18px;border:2px solid var(--border);border-radius:10px;background:var(--white);text-align:left;font-size:14px;font-weight:500;color:var(--text);transition:all 0.18s;cursor:pointer;width:100%}
+.opt:hover{border-color:var(--purple);background:var(--purple-light)}
+.opt.sel{border-color:var(--purple);background:var(--purple-light)}
+.opt-circle{width:20px;height:20px;border-radius:50%;border:2px solid var(--border);flex-shrink:0;transition:all 0.18s;display:flex;align-items:center;justify-content:center}
+.opt.sel .opt-circle{border-color:var(--purple);background:var(--purple)}
+.opt.sel .opt-circle::after{content:'';display:block;width:7px;height:7px;border-radius:50%;background:#fff}
+/* Slider */
+.slider-val{text-align:center;font-family:'DM Serif Display',serif;font-size:52px;color:var(--text);margin-bottom:12px;line-height:1}
+.slider-sub{text-align:center;font-size:13px;color:var(--muted);margin-bottom:24px;min-height:20px;font-style:italic}
+.slider-labels{display:flex;justify-content:space-between;font-size:11px;color:var(--light-txt);margin-bottom:10px;font-weight:500;letter-spacing:0.5px;text-transform:uppercase}
+input[type=range]{width:100%;height:6px;border-radius:3px;background:var(--border);appearance:none;-webkit-appearance:none;cursor:pointer}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;border-radius:50%;background:var(--purple);cursor:pointer;box-shadow:0 2px 8px rgba(125,42,184,0.4);border:3px solid #fff}
+input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;background:var(--purple);cursor:pointer;border:3px solid #fff}
+/* Acknowledgment */
+.ack{background:var(--teal);border-radius:10px;padding:14px 18px;font-size:14px;color:#fff;display:none;margin-top:14px;line-height:1.5}
+.ack.show{display:flex;align-items:flex-start;gap:10px;animation:fadeUp 0.25s ease both}
+.ack-i{font-size:16px;flex-shrink:0;margin-top:1px}
+/* Q nav */
+.q-nav{display:flex;justify-content:space-between;align-items:center;padding:0 4px}
+.btn-back{background:transparent;color:var(--muted);font-size:14px;font-weight:500;padding:10px 16px;border-radius:8px;border:1.5px solid var(--border);transition:all 0.2s}
+.btn-back:hover{border-color:var(--navy);color:var(--navy)}
+.btn-cont{background:var(--navy);color:#fff;font-size:15px;font-weight:600;padding:12px 28px;border-radius:8px;transition:all 0.2s;display:flex;align-items:center;gap:8px}
+.btn-cont:hover:not(:disabled){background:var(--purple);color:#fff}
+.btn-cont:disabled{background:var(--border);color:var(--light-txt);cursor:not-allowed}
+
+
+/* RESULTS */
+#screen-results{background:#120C1E;color:#fff;background-image:radial-gradient(circle at 12% 8%,rgba(125,42,184,0.28),transparent 55%),radial-gradient(circle at 88% 90%,rgba(200,25,138,0.22),transparent 55%),linear-gradient(180deg,#120C1E 0%,#1A0F2E 100%)}
+.r-header{background:linear-gradient(135deg,#7B2D8E 0%,#C8198A 100%);padding:16px 32px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:50;border-bottom:1px solid rgba(255,255,255,0.15)}
+.r-restart{font-size:12px;font-weight:500;color:rgba(255,255,255,0.5);background:transparent;padding:7px 14px;border-radius:6px;border:1px solid rgba(255,255,255,0.12);transition:all 0.2s}
+.r-restart:hover{color:#fff;border-color:rgba(255,255,255,0.3)}
+#results-body{max-width:720px;margin:0 auto;padding:0 24px 80px}
+.r-hero{background:var(--gradient);color:#fff;padding:28px 32px 22px;margin:0 -24px 24px;text-align:center}
+.r-icon{font-size:32px;margin-bottom:6px}
+/* v33: r-chip was using the brand gradient against the gradient r-header background,
+   creating a gradient-on-gradient visual that was hard to read. Solid navy bg with
+   white text gives proper contrast against the purple-magenta header. */
+.r-chip{display:inline-block;background:#0A0613;color:#fff;font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;padding:5px 16px;border-radius:999px;margin-bottom:16px;border:1.5px solid rgba(255,255,255,0.18)}
+.r-hero h1{font-size:clamp(32px,5vw,46px);color:#fff;margin-bottom:12px;letter-spacing:-0.5px}
+.r-tag{font-size:18px;color:var(--orange);background:var(--gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;font-style:italic;font-family:'DM Serif Display',serif;margin-bottom:20px}
+.r-desc{font-size:15px;color:rgba(255,255,255,0.7);max-width:540px;margin:0 auto;line-height:1.75}
+.section{background:#fff;border:1.5px solid var(--border);border-radius:16px;padding:32px;margin-bottom:18px}
+.s-label{font-size:11px;font-weight:700;background:var(--gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;text-transform:uppercase;letter-spacing:1.5px;margin-bottom:8px}
+.section h2{font-size:22px;color:var(--navy);margin-bottom:16px;letter-spacing:-0.3px}
+.section>p{font-size:15px;color:var(--muted);line-height:1.75}
+.gaps{display:flex;flex-direction:column;gap:12px;margin-top:4px}
+.gap{display:flex;gap:14px;padding:16px;border:1.5px solid var(--border);border-radius:10px;align-items:flex-start;transition:border-color 0.2s}
+.gap:first-child{border-color:var(--purple);background:var(--purple-light)}
+.gap-n{width:28px;height:28px;border-radius:50%;background:var(--navy);color:#fff;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px}
+.gap:first-child .gap-n{background:var(--gradient);color:#fff}
+.gap-t{font-size:14px;font-weight:700;color:var(--navy);margin-bottom:4px}
+.gap-d{font-size:13px;color:var(--muted);line-height:1.6}
+.moves{display:flex;flex-direction:column;gap:14px;margin-top:4px}
+.move{display:flex;gap:14px;align-items:flex-start}
+.move-n{width:32px;height:32px;border-radius:8px;background:var(--gradient);color:#fff;font-family:'DM Serif Display',serif;font-size:16px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.move-t{font-size:14px;color:var(--text);line-height:1.65;padding-top:5px}
+.paths{display:flex;flex-direction:column;gap:10px;margin-top:4px}
+.path{padding:16px 18px;border:1.5px solid var(--border);border-radius:10px;transition:all 0.2s}
+.path:first-child{border-color:var(--teal);background:var(--teal-light)}
+.path-t{font-size:15px;font-weight:700;color:var(--navy);margin-bottom:4px;display:flex;align-items:center;gap:8px}
+.path-b{font-size:9px;font-weight:700;background:var(--gradient);color:#fff;padding:2px 8px;border-radius:999px;letter-spacing:0.5px;text-transform:uppercase}
+.path:not(:first-child) .path-b{display:none}
+.path-r{font-size:13px;color:var(--muted);line-height:1.6}
+.stmt{background:var(--navy);border-radius:12px;padding:28px;margin-top:4px}
+.stmt-t{font-family:'DM Serif Display',serif;font-size:17px;color:#fff;line-height:1.7;margin-bottom:14px}
+.stmt-a{font-size:11px;color:rgba(255,255,255,0.35);font-style:italic;margin-bottom:18px}
+.btn-copy{display:inline-flex;align-items:center;gap:8px;background:var(--gradient);color:#fff;font-size:13px;font-weight:700;padding:10px 20px;border-radius:7px;transition:all 0.2s}
+.btn-copy:hover{opacity:0.9}
+.btn-copy.copied{background:var(--magenta);color:#fff}
+.encourage{background:#0A0613;border:1px solid rgba(200,25,138,0.45);border-radius:16px;padding:40px 36px 36px;margin-bottom:18px;color:#fff;position:relative;overflow:hidden}
+.encourage::before{content:'\201C';position:absolute;top:-22px;left:18px;font-family:'DM Serif Display',serif;font-size:120px;line-height:1;color:rgba(200,25,138,0.5);pointer-events:none}
+.encourage::after{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:var(--gradient)}
+.encourage p{font-size:19px;line-height:1.75;font-style:italic;font-family:'DM Serif Display',serif;color:#fff;position:relative;z-index:2;padding-left:8px}
+.encourage-attr{margin-top:18px;font-size:11px;color:rgba(255,255,255,0.7);letter-spacing:1.5px;text-transform:uppercase;font-style:normal;font-family:'DM Sans',sans-serif}
+.cta{background:var(--navy);border-radius:16px;padding:36px;margin-bottom:18px;text-align:center}
+.cta h3{font-size:24px;color:#fff;margin-bottom:10px}
+.cta p{font-size:14px;color:rgba(255,255,255,0.72);margin-bottom:24px;line-height:1.6}
+.btn-cta{display:inline-flex;align-items:center;gap:10px;background:var(--gradient);color:#fff;font-size:16px;font-weight:700;padding:14px 32px;border-radius:10px;transition:all 0.2s}
+.btn-cta:hover{opacity:0.9;transform:translateY(-2px);box-shadow:0 8px 28px rgba(200,25,138,0.45)}
+.r-foot{text-align:center;padding:24px;font-size:12px;color:var(--light-txt)}
+.r-foot strong{background:var(--gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+
+@media(max-width:540px){
+ .w-nav,.q-top,.r-header{padding:14px 18px}
+ .w-body{padding:48px 18px}
+ .expect{grid-template-columns:1fr}
+ .q-body{padding:32px 16px}
+ .q-card{padding:26px 20px}
+ .r-hero{padding:36px 20px;margin:0 -24px 24px}
+ .section,.cta{padding:24px 20px}
+ .stmt{padding:22px 20px}
+ .stmt-t{font-size:15px}
+}
+/* === UNIFIED TOP NAV === */
+.top-nav{position:sticky;top:0;z-index:100;background:rgba(18,12,30,0.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);padding:14px 28px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,0.06)}
+.top-nav-brand{display:flex;align-items:center;gap:6px;cursor:pointer}
+.top-nav-brand .brand{font-size:20px;color:#fff;letter-spacing:-0.3px;font-family:'DM Serif Display',serif}
+.top-nav-brand .brand span{background:var(--gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.top-nav-links{display:flex;align-items:center;gap:6px}
+.top-nav-links a{font-size:13px;font-weight:500;color:rgba(255,255,255,0.65);padding:8px 14px;border-radius:8px;cursor:pointer;transition:all 0.2s}
+.top-nav-links a:hover{color:#fff;background:rgba(255,255,255,0.06)}
+.top-nav-links a.active{color:#fff;background:rgba(200,25,138,0.18)}
+.top-nav-cta{display:inline-flex;align-items:center;gap:6px;background:var(--gradient);color:#fff;font-size:13px;font-weight:700;padding:9px 18px;border-radius:8px;cursor:pointer;border:none;font-family:'DM Sans',sans-serif;letter-spacing:-0.1px}
+.top-nav-cta:hover{opacity:0.92;transform:translateY(-1px);box-shadow:0 4px 18px rgba(200,25,138,0.4)}
+/* Mobile nav — keep all links visible by horizontal-scrolling instead of hiding.
+   User-test caught that About / FAQ / Log In were vanishing at portrait widths. */
+@media(max-width:680px){
+  .top-nav{flex-wrap:wrap;gap:8px;padding:10px 12px}
+  .top-nav-links{display:flex !important;flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;width:100%;order:3;padding-bottom:4px;scrollbar-width:thin}
+  .top-nav-links::-webkit-scrollbar{height:3px}
+  .top-nav-links::-webkit-scrollbar-thumb{background:rgba(200,25,138,0.5);border-radius:2px}
+  .top-nav-links a{flex-shrink:0;padding:6px 12px;font-size:12.5px;white-space:nowrap}
+  .top-nav-cta{padding:7px 14px;font-size:12px;flex-shrink:0}
+  .top-nav-brand{flex:1;min-width:0}
+  .top-nav-brand .brand{font-size:17px}
+}
+@media(max-width:680px){.top-nav-links a{padding:6px 10px;font-size:12px}.top-nav{padding:10px 14px}.top-nav-brand .brand{font-size:17px}.top-nav-cta{padding:7px 12px;font-size:12px}}
+
+.hero-free-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(16,185,129,0.12);border:1px solid rgba(16,185,129,0.4);color:#10b981;font-size:11px;font-weight:700;letter-spacing:1.5px;padding:6px 16px;border-radius:999px;text-transform:uppercase;margin-bottom:18px}
+
+.how-section{padding:80px 24px;background:#FAF8FF;color:#1A1230}
+.how-inner{max-width:960px;margin:0 auto}
+.how-eyebrow{text-align:center;color:#C8198A;font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;margin-bottom:12px}
+.how-title{text-align:center;font-family:'DM Serif Display',serif;font-size:clamp(28px,4vw,40px);color:#120C1E;margin-bottom:10px;letter-spacing:-0.5px}
+.how-sub{text-align:center;color:#5C5270;max-width:540px;margin:0 auto 50px;line-height:1.7;font-size:15px}
+.how-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+@media(max-width:840px){.how-steps{grid-template-columns:1fr}}
+.how-step{background:#fff;border:1.5px solid #E4D8F8;border-radius:18px;padding:30px 26px;position:relative;transition:transform 0.2s,box-shadow 0.2s}
+.how-step:hover{transform:translateY(-4px);box-shadow:0 12px 36px rgba(125,42,184,0.12)}
+.how-step-num{font-family:'DM Serif Display',serif;font-size:48px;background:var(--gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;line-height:1;margin-bottom:14px}
+.how-step h4{font-family:'DM Serif Display',serif;font-size:20px;color:#120C1E;margin-bottom:8px}
+.how-step p{color:#5C5270;font-size:14px;line-height:1.7}
+
+.value-section{padding:80px 24px;background:#120C1E;color:#fff}
+.value-inner{max-width:960px;margin:0 auto}
+.value-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:40px}
+@media(max-width:840px){.value-grid{grid-template-columns:1fr}}
+.value-card{background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.08);border-radius:16px;padding:30px 26px}
+.value-icon{width:48px;height:48px;border-radius:12px;background:var(--gradient);display:flex;align-items:center;justify-content:center;font-size:22px;margin-bottom:18px}
+.value-card h4{font-family:'DM Serif Display',serif;font-size:19px;color:#fff;margin-bottom:8px}
+.value-card p{color:rgba(255,255,255,0.6);font-size:14px;line-height:1.7}
+
+/* Trust / Early-access section — unified with brand navy surface */
+.trust-section{padding:80px 24px;background:#120C1E;color:#fff;position:relative;overflow:hidden}
+.trust-section::before{content:'';position:absolute;top:-180px;right:-100px;width:520px;height:520px;background:radial-gradient(circle,rgba(125,42,184,0.22) 0%,transparent 65%);pointer-events:none}
+.trust-inner{max-width:780px;margin:0 auto;text-align:center;position:relative;z-index:2}
+.trust-label{display:inline-block;font-size:11px;color:#C8198A;background:rgba(200,25,138,0.12);border:1px solid rgba(200,25,138,0.35);font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:6px 16px;border-radius:999px;margin-bottom:28px}
+.beta-card{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.1);border-radius:20px;padding:44px 36px;backdrop-filter:blur(10px)}
+.beta-headline{font-family:'DM Serif Display',serif;font-size:clamp(22px,3.4vw,30px);color:#fff;margin-bottom:16px;letter-spacing:-0.3px;line-height:1.25}
+.beta-body{color:rgba(255,255,255,0.7);font-size:15px;line-height:1.75;margin-bottom:14px;max-width:580px;margin-left:auto;margin-right:auto}
+.beta-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:32px;padding-top:28px;border-top:1px solid rgba(255,255,255,0.08)}
+@media(max-width:540px){.beta-stats{grid-template-columns:1fr;gap:14px}}
+.beta-stat-num{font-family:'DM Serif Display',serif;font-size:34px;background:var(--gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;line-height:1;margin-bottom:6px}
+.beta-stat-lbl{font-size:12px;color:rgba(255,255,255,0.72);letter-spacing:.5px}
+
+/* About section — homepage */
+.about-section{padding:80px 24px;background:#120C1E;color:#fff;position:relative;overflow:hidden;border-top:1px solid rgba(255,255,255,0.05)}
+.about-section::before{content:'';position:absolute;top:-150px;left:-100px;width:480px;height:480px;background:radial-gradient(circle,rgba(200,25,138,0.18) 0%,transparent 65%);pointer-events:none}
+.about-inner{max-width:780px;margin:0 auto;position:relative;z-index:2;text-align:center}
+.about-eyebrow{display:inline-block;font-size:11px;color:#C8198A;background:rgba(200,25,138,0.12);border:1px solid rgba(200,25,138,0.35);font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:6px 16px;border-radius:999px;margin-bottom:20px}
+.about-title{font-family:'DM Serif Display',serif;font-size:clamp(28px,4vw,40px);color:#fff;margin-bottom:18px;letter-spacing:-0.5px;line-height:1.2}
+.about-body{color:rgba(255,255,255,0.72);font-size:16px;line-height:1.8;margin-bottom:18px}
+.about-foot{margin-top:32px;padding-top:24px;border-top:1px solid rgba(255,255,255,0.08);font-size:13px;color:rgba(255,255,255,0.5)}
+.about-foot strong{color:#fff;font-weight:600}
+
+/* How It Works — switch to navy surface to match the brand */
+.how-section{background:#120C1E;color:#fff;position:relative;overflow:hidden}
+.how-section::before{content:'';position:absolute;bottom:-180px;left:-100px;width:520px;height:520px;background:radial-gradient(circle,rgba(125,42,184,0.18) 0%,transparent 65%);pointer-events:none}
+.how-inner{position:relative;z-index:2}
+.how-title{color:#fff !important}
+.how-sub{color:rgba(255,255,255,0.6) !important}
+.how-step{background:rgba(255,255,255,0.04);border-color:rgba(255,255,255,0.08)}
+.how-step:hover{box-shadow:0 12px 36px rgba(200,25,138,0.18)}
+.how-step h4{color:#fff !important}
+.how-step p{color:rgba(255,255,255,0.65) !important}
+
+/* v33: was #FAF8FF (off-white) which read as a "white wall" on the navy theme.
+   Now uses the same navy + brand-gradient overlay treatment as the rest of the site. */
+#screen-pricing{background:#120C1E;color:#fff;background-image:radial-gradient(circle at 12% 8%,rgba(125,42,184,0.22),transparent 55%),radial-gradient(circle at 88% 90%,rgba(200,25,138,0.18),transparent 55%)}
+.pricing-hero{background:linear-gradient(135deg,#120C1E 0%,#1C1430 100%);padding:72px 24px 60px;text-align:center;color:#fff}
+.pricing-hero-eyebrow{display:inline-block;background:rgba(200,25,138,0.18);color:#C8198A;font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:6px 16px;border-radius:999px;margin-bottom:18px;border:1px solid rgba(200,25,138,0.3)}
+.pricing-hero h1{font-family:'DM Serif Display',serif;font-size:clamp(32px,5vw,48px);margin-bottom:12px;letter-spacing:-0.5px;color:#fff}
+.pricing-hero p{color:rgba(255,255,255,0.65);font-size:16px;max-width:540px;margin:0 auto;line-height:1.7}
+.pricing-wrap-outer{max-width:1100px;margin:-32px auto 0;padding:0 24px 80px;position:relative;z-index:2}
+.pricing-grid-outer{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media(max-width:880px){.pricing-grid-outer{grid-template-columns:1fr;gap:14px}}
+.tier-card-outer{background:#fff;border:1.5px solid #E4D8F8;border-radius:20px;padding:32px 26px;display:flex;flex-direction:column;position:relative;box-shadow:0 4px 18px rgba(0,0,0,0.04)}
+.tier-card-outer.featured{border-color:#C8198A;box-shadow:0 18px 50px rgba(200,25,138,0.18);transform:translateY(-8px)}
+.tier-card-outer.featured::before{content:'MOST POPULAR';position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--gradient);color:#fff;font-size:10px;font-weight:800;letter-spacing:1.5px;padding:6px 16px;border-radius:999px}
+/* flex-wrap so the badge doesn't push title text out of bounds on narrow cards;
+   min-width:0 on the title text so it can shrink/wrap inside the flex container. */
+.tier-card-outer .tier-name{font-family:'DM Serif Display',serif;font-size:24px;color:#120C1E;margin-bottom:6px;display:flex;align-items:center;gap:10px;flex-wrap:wrap;min-width:0;line-height:1.15}
+.tier-card-outer .tier-pitch{color:#5C5270;font-size:14px;margin-bottom:18px;min-height:42px;line-height:1.55}
+.tier-card-outer .tier-price{font-family:'DM Serif Display',serif;font-size:48px;color:#120C1E;line-height:1}
+.tier-card-outer .tier-price small{font-size:14px;color:#5C5270;font-weight:500;font-family:'DM Sans',sans-serif;margin-left:6px}
+.tier-card-outer .tier-billing{color:#9A90B5;font-size:12px;margin-top:4px;margin-bottom:24px}
+.tier-card-outer .tier-features{list-style:none;padding:0;margin:0 0 24px;flex:1}
+.tier-card-outer .tier-features li{display:flex;gap:10px;font-size:14px;color:#1A1230;padding:9px 0;border-bottom:1px dashed #F0E5FB;line-height:1.55}
+.tier-card-outer .tier-features li:last-child{border-bottom:none}
+.tier-card-outer .tier-features li::before{content:'\2713';color:#10b981;font-weight:800;flex-shrink:0;font-size:18px;line-height:1.4;width:18px;text-align:center}
+.tier-card-outer .tier-features li.dim{color:#9A90B5}
+.tier-card-outer .tier-features li.dim::before{content:'\2014';color:#9A90B5;font-size:18px;width:18px;text-align:center}
+.tier-card-outer .tier-cta{display:block;text-align:center;padding:14px;border-radius:10px;font-weight:700;font-size:15px;cursor:pointer;border:none;transition:all 0.2s;font-family:'DM Sans',sans-serif;width:100%}
+.tier-card-outer .tier-cta.free{background:#fff;color:#120C1E;border:1.5px solid #120C1E}
+.tier-card-outer .tier-cta.free:hover{background:#120C1E;color:#fff}
+.tier-card-outer .tier-cta.pro{background:var(--gradient);color:#fff}
+.tier-card-outer .tier-cta.pro:hover{opacity:0.92;transform:translateY(-1px);box-shadow:0 8px 28px rgba(200,25,138,0.45)}
+.tier-card-outer .tier-cta.premium{background:#120C1E;color:#fff}
+.tier-card-outer .tier-cta.premium:hover{background:#1C1430}
+/* Book-a-call CTA below the Elite tier — direct Outlook Bookings link */
+.tier-book-cta{display:block;width:100%;margin-top:10px;padding:12px 16px;background:linear-gradient(135deg,rgba(16,185,129,0.12),rgba(13,148,136,0.12));border:1.5px solid rgba(16,185,129,0.4);color:#10b981;border-radius:10px;font-weight:700;font-size:13px;text-align:center;text-decoration:none;transition:all .2s;font-family:'DM Sans',sans-serif}
+.tier-book-cta:hover{background:linear-gradient(135deg,rgba(16,185,129,0.22),rgba(13,148,136,0.22));border-color:#10b981;color:#0d9488;transform:translateY(-1px)}
+/* About-section "Book intro call" CTA card */
+.about-book-card{margin-top:36px;padding:24px 26px;background:rgba(16,185,129,0.06);border:1.5px solid rgba(16,185,129,0.35);border-radius:14px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;text-align:left}
+.about-book-card-text{flex:1;min-width:240px;color:#fff}
+.about-book-card-text strong{display:block;font-size:15px;color:#6EE7B7;margin-bottom:4px}
+.about-book-card-text span{font-size:13px;color:rgba(255,255,255,0.65);line-height:1.5}
+.about-book-cta{flex-shrink:0;display:inline-flex;align-items:center;gap:8px;padding:11px 22px;background:#10b981;color:#0A0613;font-weight:700;font-size:13px;border-radius:8px;text-decoration:none;transition:all .2s;font-family:'DM Sans',sans-serif}
+.about-book-cta:hover{background:#6EE7B7;transform:translateY(-1px);box-shadow:0 6px 20px rgba(16,185,129,0.3)}
+
+.tier-badge{display:inline-block;padding:3px 9px;border-radius:999px;font-size:9px;font-weight:800;letter-spacing:1px;text-transform:uppercase;line-height:1.4}
+.tier-badge.free{background:#d1fae5;color:#065f46}
+.tier-badge.pro{background:var(--gradient);color:#fff}
+.tier-badge.premium{background:linear-gradient(135deg,#C8198A 0%,#E8440E 100%);color:#fff}
+.price-placeholder{outline:2px dashed rgba(200,25,138,0.5);outline-offset:3px;border-radius:4px}
+
+.compare-section{max-width:1100px;margin:64px auto 0;padding:0 24px}
+.compare-title{font-family:'DM Serif Display',serif;text-align:center;font-size:28px;color:#120C1E;margin-bottom:32px}
+.compare-table{width:100%;background:#fff;border:1.5px solid #E4D8F8;border-radius:18px;overflow:hidden;border-collapse:separate;border-spacing:0;font-size:14px}
+.compare-table th,.compare-table td{padding:14px 18px;text-align:left;border-bottom:1px solid #F0E5FB}
+.compare-table th{background:#FAF8FF;font-weight:700;color:#120C1E;font-size:12px;text-transform:uppercase;letter-spacing:1px}
+.compare-table th.center,.compare-table td.center{text-align:center}
+.compare-table tr:last-child td{border-bottom:none}
+.compare-table td.feat{color:#1A1230;font-weight:500}
+.compare-yes{color:#10b981;font-weight:800;font-size:18px}
+.compare-no{color:#D9CFE6;font-size:18px}
+
+.outer-faq{max-width:760px;margin:60px auto 0;padding:0 24px 80px}
+.outer-faq h3{font-family:'DM Serif Display',serif;text-align:center;font-size:28px;color:#120C1E;margin-bottom:24px}
+.outer-faq-row{background:#fff;border:1.5px solid #E4D8F8;border-radius:12px;margin-bottom:10px;overflow:hidden;transition:border-color .25s ease}
+.outer-faq-row:hover{border-color:#C8198A}
+.outer-faq-row.open{border-color:#C8198A;background:rgba(200,25,138,0.03)}
+.outer-faq-q{padding:18px 22px;font-weight:600;color:#120C1E;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-size:15px;gap:14px}
+.outer-faq-q::after{content:'+';color:#C8198A;font-size:22px;font-weight:300;transition:transform .35s ease;flex-shrink:0;width:22px;text-align:center;line-height:1}
+.outer-faq-row.open .outer-faq-q::after{content:'+';transform:rotate(45deg)}
+/* Smooth open/close — grid-template-rows trick (no jumpy max-height) */
+.outer-faq-a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s ease;color:#5C5270;font-size:14px;line-height:1.7}
+.outer-faq-a > .outer-faq-a-inner{overflow:hidden;padding:0 22px}
+.outer-faq-row.open .outer-faq-a{grid-template-rows:1fr}
+.outer-faq-row.open .outer-faq-a > .outer-faq-a-inner{padding:0 22px 20px}
+
+.secondary-ctas{display:flex;justify-content:center;gap:14px;margin-top:20px;flex-wrap:wrap}
+.btn-secondary{background:transparent;border:1.5px solid rgba(255,255,255,0.2);color:rgba(255,255,255,0.8);font-size:14px;font-weight:500;padding:12px 24px;border-radius:8px;cursor:pointer;font-family:'DM Sans',sans-serif;display:inline-flex;align-items:center;gap:8px;transition:all 0.2s}
+.btn-secondary:hover{border-color:rgba(200,25,138,0.6);color:#fff}
+.export-bar{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:32px 0 8px;padding:24px;background:rgba(255,255,255,0.04);border-radius:14px;border:1px solid rgba(255,255,255,0.08)}
+.export-bar-label{width:100%;text-align:center;font-size:12px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,0.35);margin-bottom:4px}
+.btn-export{display:inline-flex;align-items:center;gap:8px;padding:11px 22px;border-radius:8px;font-size:14px;font-weight:600;font-family:'DM Sans',sans-serif;cursor:pointer;border:none;transition:all 0.2s}
+.btn-export-pdf{background:linear-gradient(135deg,#7D2AB8,#C8198A);color:#fff}
+.btn-export-pdf:hover{opacity:0.88}
+.btn-export-docx{background:#1e5eb8;color:#fff}
+.btn-export-docx:hover{opacity:0.88}
+.btn-export-txt{background:rgba(255,255,255,0.1);color:rgba(255,255,255,0.85);border:1px solid rgba(255,255,255,0.15)!important}
+.btn-export-txt:hover{background:rgba(255,255,255,0.16)}
+</style>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/html-docx-js/dist/html-docx.js"></script>
+<!-- Google Analytics 4 — replace G-L755LHC6W8 with your real GA4 Measurement ID -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L755LHC6W8"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-L755LHC6W8', { anonymize_ip: true });
+</script>
+</head>
+<body>
+
+<!-- WELCOME SCREEN -->
+<div class="screen active" id="screen-welcome">
+ <nav class="top-nav">
+ <div class="top-nav-brand" onclick="location.href='index.html'">
+  <a class='brand-link' href='/' style='text-decoration:none;color:inherit;display:inline-block'><div class="brand">TrajectIQ<span>™</span></div></a>
+ </div>
+ <div class="top-nav-links">
+  <a class='active' href='/'>Home</a>
+  <a href='/platform'>Platform</a>
+  <a href='/platform#tab-app'>Career Analyzer</a>
+  <a href='/platform#tab-gap_analysis'>Gap Analysis</a>
+  <a href='/pricing'>Pricing</a>
+  <a href='/platform#tab-about'>About</a>
+  <a href='/sample-report'>Sample Report</a>
+  <a href='/contact'>Contact</a>
+  <a href='/login'>Log In</a>
+ </div>
+ <button class="top-nav-cta" onclick="startAssessment()">Start Free →</button>
+</nav>
+ <div class="w-body" id="main-content" tabindex="-1">
+ <div class="hero-free-badge">100% FREE · No signup · 5 minutes</div>
+ <div class="eyebrow">Career Intelligence Assessment</div>
+ <h1>Find out which career type<br><em>you actually are.</em></h1>
+ <p class="w-sub">10 honest questions. A personalized career identity, your three next moves, and a shareable Career Intelligence Statement — all in under 5 minutes.</p>
+ <div class="type-chips">
+ <div class="chip">The Explorer</div>
+ <div class="chip">The Builder</div>
+ <div class="chip">The Pivot</div>
+ <div class="chip">The Accelerator</div>
+ <div class="chip">The Realigner</div>
+ </div>
+ <div class="expect">
+ <div class="expect-item"><div class="expect-num">01</div><p>10 short questions — honest, specific, no fluff</p></div>
+ <div class="expect-item"><div class="expect-num">02</div><p>Your career identity type with a personalized snapshot</p></div>
+ <div class="expect-item"><div class="expect-num">03</div><p>Next 3 moves, career paths, and a shareable statement</p></div>
+ </div>
+ <button class="btn-start" onclick="startAssessment()">Start My Assessment
+ <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+ </button>
+ <div class="secondary-ctas">
+ <a class='btn-secondary' href='/sample-report'>📋 See a Sample Report
+ <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+ </a>
+ <a class='btn-secondary' href='/platform'>Explore Full Platform
+ <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+ </a>
+ <button class="btn-secondary" onclick="openPricing()">View Pricing
+ <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+ </button>
+ </div>
+ <div style="margin-top:24px;font-size:11px;color:rgba(255,255,255,0.35);letter-spacing:0.5px">
+ &nbsp;Patent Pending — U.S. Provisional Application No. 64/061,958 &nbsp;·&nbsp; Fustech Consulting, LLC
+ </div>
+ <div style="margin-top:14px;font-size:11px;color:rgba(255,255,255,0.3);letter-spacing:0.3px">
+ Used this device before? <a href="javascript:void(0)" onclick="confirmResetData()" style="color:rgba(200,25,138,0.7);cursor:pointer;text-decoration:underline;text-decoration-color:rgba(200,25,138,0.3);text-underline-offset:3px">Start fresh →</a>
+ </div>
+ </div>
+
+ <!-- HOW IT WORKS -->
+ <section class="how-section">
+ <div class="how-inner">
+ <div class="how-eyebrow">How It Works</div>
+ <h2 class="how-title">Career clarity in three steps.</h2>
+ <p class="how-sub">From "I'm not sure where I'm going" to a clear, actionable career direction — in under 5 minutes.</p>
+ <div class="how-steps">
+ <div class="how-step"><div class="how-step-num">01</div><h4>Take the 10-Q assessment</h4><p>Answer 10 honest questions about your current career state, blockers, and goals. <strong>Your answers become the input</strong> for everything the platform recommends — career type, top moves, gap analysis, and personalized paths.</p></div>
+ <div class="how-step"><div class="how-step-num">02</div><h4>Get your career identity</h4><p>We score you across 5 dimensions and surface your career type — Explorer, Builder, Pivot, Accelerator, or Realigner — with a personalized snapshot of where you are.</p></div>
+ <div class="how-step"><div class="how-step-num">03</div><h4>Act on your next 3 moves</h4><p>You leave with 3 specific next actions, 5 career paths that fit your profile, and a shareable Career Intelligence Statement for LinkedIn and cover letters.</p></div>
+ </div>
+ </div>
+ </section>
+
+ <!-- WHY TRAJECTIQ -->
+ <section class="value-section">
+ <div class="value-inner">
+ <div class="how-eyebrow" style="color:#C8198A">Why TrajectIQ</div>
+ <h2 class="how-title" style="color:#fff">Built by talent strategists. Not by software engineers playing HR.</h2>
+ <div class="value-grid">
+ <div class="value-card"><div class="value-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg></div><h4>Specific, not generic</h4><p>Most career tools give you a personality type and a pat on the back. TrajectIQ gives you a measurable next step, a target role, and the positioning to land it.</p></div>
+ <div class="value-card"><div class="value-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="13 2 4 14 12 14 11 22 20 10 12 10 13 2"/></svg></div><h4>Built for speed</h4><p>The free quiz takes under 5 minutes. The full platform takes under 20. Designed for professionals who move fast and need answers — not another deck of questions.</p></div>
+ <div class="value-card"><div class="value-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5" fill="#fff"/></svg></div><h4>Strategic, not soft</h4><p>20+ years of talent strategy distilled into a system. We tell you the truth about your positioning, your gaps, and your highest-probability paths — even when it's uncomfortable.</p></div>
+ </div>
+ </div>
+ </section>
+
+ <!-- FOUNDING COHORT -->
+ <section class="trust-section">
+ <div class="trust-inner">
+ <div class="trust-label">Founding cohort</div>
+ <div class="beta-card">
+   <h3 class="beta-headline">Be one of the first stories on this page.</h3>
+   <p class="beta-body">TrajectIQ&trade; is new, and we'd rather show you one real result than ten polished fakes. We're holding off on testimonials until our first members run the analyzer and tell us, in their own words, what actually worked.</p>
+   <p class="beta-body">Take the free quiz. If it sharpens how you're thinking about your next move, write us a line — your story belongs here, not a stock quote we made up.</p>
+   <div class="beta-stats">
+     <div class="beta-stat"><div class="beta-stat-num">5</div><div class="beta-stat-lbl">Career archetypes</div></div>
+     <div class="beta-stat"><div class="beta-stat-num">10</div><div class="beta-stat-lbl">Questions to clarity</div></div>
+     <div class="beta-stat"><div class="beta-stat-num">&lt;5 min</div><div class="beta-stat-lbl">To your career type</div></div>
+   </div>
+ </div>
+ </div>
+ </section>
+
+ <!-- ABOUT -->
+ <section class="about-section" id="about">
+   <div class="about-inner">
+     <div class="about-eyebrow">About TrajectIQ</div>
+     <h2 class="about-title">Built by talent strategists who got tired of generic career tools.</h2>
+     <p class="about-body">TrajectIQ™ is the flagship product of <strong>Fustech Consulting, LLC</strong> — a Florida-based talent strategy firm. After 20+ years inside Fortune 500 hiring rooms and executive search engagements, we built the tool we wished existed: one that gives professionals real direction, not personality types and platitudes.</p>
+     <p class="about-body">Every recommendation in the platform is deterministic. No randomness, no horoscopes — your answers in, your specific next moves out. The free 10-question quiz is the same engine that powers our paid Intelligence Modules, just at a different depth.</p>
+     <div class="about-book-card" style="margin-top:24px;background:rgba(200,25,138,0.06);border-color:rgba(200,25,138,0.35)">
+       <div class="about-book-card-text">
+         <strong style="color:#f0abda">Curious what a finished report looks like?</strong>
+         <span>Walk through a fictional candidate's full TrajectIQ™ report — every tab, every score, every recommendation — before you spend a minute on the quiz.</span>
+       </div>
+       <a class='about-book-cta' href='/sample-report' onmouseout='this.style.background=\'#C8198A\';this.style.color=\'#fff\'' onmouseover='this.style.background=\'#f0abda\';this.style.color=\'#0A0613\'' style='background:#C8198A;color:#fff'>📋 See a sample report →</a>
+     </div>
+     <div class="about-book-card">
+       <div class="about-book-card-text">
+         <strong>Want to talk to a strategist first?</strong>
+         <span>Book a free 30-minute intro call directly on our calendar — no sales pitch, just a conversation about your situation.</span>
+       </div>
+       <!-- TODO: This URL is mom's 60-min 1:1 strategy review (Elite-tier benefit). When mom sends the dedicated 15-min intro booking link, swap the href below. -->
+       <a class="about-book-cta" href="https://bookings.cloud.microsoft/bookwithme/user/e9dd812883a4454194914a13c9cd3619%40FustechConsulting.com/meetingtype/9FWNbrtFmE22RZ3IdVj71g2?bookingcode=26ef2bb4-b583-43b6-b739-54a05de60642&anonymous&ismsaljsauthenabled" target="_blank" rel="noopener">📅 Book 30-min intro →</a>
+     </div>
+     <div class="about-foot">
+       <strong>Patent Pending</strong> — U.S. Provisional Application No. 64/061,958 · © 2025 Fustech Consulting, LLC
+     </div>
+   </div>
+ </section>
+
+ <!-- FINAL CTA -->
+ <section style="background:linear-gradient(135deg,#120C1E 0%,#1C1430 60%,#241638 100%);padding:80px 24px;text-align:center;color:#fff">
+ <h2 style="font-family:'DM Serif Display',serif;font-size:clamp(2rem,4vw,2.8rem);color:#fff;margin-bottom:.7rem;letter-spacing:-.5px">Ready to find out which career type you are?</h2>
+ <p style="color:rgba(255,255,255,0.65);font-size:1.05rem;max-width:540px;margin:0 auto 2rem;line-height:1.65">Take the 10-question Career Clarity Quiz — 100% free, no signup, under 5 minutes.</p>
+ <div style="display:flex;justify-content:center;gap:14px;flex-wrap:wrap">
+ <button onclick="startAssessment()" style="background:var(--gradient);color:#fff;font-size:1rem;font-weight:700;padding:14px 30px;border-radius:10px;border:none;cursor:pointer;font-family:'DM Sans',sans-serif;display:inline-flex;align-items:center;gap:8px;transition:all .2s">Start the Free Quiz
+ <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+ </button>
+ <a href='/platform' style='background:transparent;border:1.5px solid rgba(255,255,255,0.25);color:rgba(255,255,255,0.85);font-size:1rem;font-weight:500;padding:14px 26px;border-radius:10px;cursor:pointer;font-family:\'DM Sans\',sans-serif;display:inline-flex;align-items:center;gap:8px;transition:all .2s;text-decoration:none'>Or explore the platform</a>
+ </div>
+ </section>
+
+ <!-- FOOTER -->
+ <footer style="background:#0A0613;padding:48px 24px 28px;color:rgba(255,255,255,0.72);font-size:.85rem;text-align:center">
+ <div style="max-width:960px;margin:0 auto">
+ <div style="font-family:'DM Serif Display',serif;font-size:1.6rem;color:#fff;margin-bottom:.5rem">TrajectIQ<span style="background:var(--gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">™</span></div>
+ <div style="margin-bottom:24px;max-width:480px;margin-left:auto;margin-right:auto">AI-powered career intelligence for professionals who take their trajectory seriously.</div>
+ <div style="display:flex;justify-content:center;gap:24px;flex-wrap:wrap;margin-bottom:24px;font-size:.85rem">
+ <a onclick="goToWelcome()" style="color:rgba(255,255,255,0.65);cursor:pointer">Home</a>
+ <a href='/platform' style='color:rgba(255,255,255,0.65)'>Platform</a>
+ <a onclick="openPricing()" style="color:rgba(255,255,255,0.65);cursor:pointer">Pricing</a>
+ <a onclick="goToAbout()" style="color:rgba(255,255,255,0.65);cursor:pointer">About</a>
+ <a href='/platform#tab-about' style='color:rgba(255,255,255,0.65)'>FAQ</a>
+ </div>
+ <div style="padding-top:20px;border-top:1px solid rgba(255,255,255,0.08);font-size:.75rem;color:rgba(255,255,255,0.7)">© 2025 Fustech Consulting, LLC · Patent Pending</div>
+ </div>
+ </footer>
+
+</div>
+
+<!-- QUESTION SCREEN -->
+<div class="screen" id="screen-questions">
+ <div class="q-header">
+ <div class="q-top">
+ <div class="top-nav-brand" onclick="location.href='index.html'" style="margin:0"><a class='brand-link' href='/' style='text-decoration:none;color:inherit;display:inline-block'><div class="brand">TrajectIQ<span>™</span></div></a></div>
+ <div class="q-counter" id="q-counter">Question 1 of 10</div>
+ </div>
+ <div class="q-progress"><div class="q-bar" id="q-bar" style="width:10%"></div></div>
+ </div>
+ <div class="q-body">
+ <div class="q-card" id="q-card"></div>
+ <div class="q-nav">
+ <button class="btn-back" id="btn-back" onclick="prevQ()">← Back</button>
+ <button class="btn-cont" id="btn-cont" disabled onclick="nextQ()">Continue
+ <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+ </button>
+ </div>
+ </div>
+</div>
+
+<!-- RESULTS SCREEN -->
+<div class="screen" id="screen-results" tabindex="-1" aria-labelledby="results-heading">
+ <div class="r-header">
+ <div class="top-nav-brand" onclick="location.href='index.html'" style="margin:0"><a class='brand-link' href='/' style='text-decoration:none;color:inherit;display:inline-block'><div class="brand">TrajectIQ<span>™</span></div></a></div>
+ <div style="display:flex;gap:8px">
+ <button class="r-restart" onclick="openPricing()" aria-label="View pricing plans">View Pricing</button>
+ <button class="r-restart" onclick="startOver()" aria-label="Restart the quiz from question 1">← Start Over</button>
+ </div>
+ </div>
+ <h2 id="results-heading" class="sr-only">Your TrajectIQ career assessment results</h2>
+ <div id="results-body" aria-live="polite" aria-atomic="true" role="region" aria-label="Career type, recommended next moves, and Career Intelligence Statement"></div>
+</div>
+
+<script>
+// ============================================================
+// QUESTIONS (10) with options + per-option acknowledgments
+// ============================================================
+const QUESTIONS = [
+ { key:'current_state', q:"How would you describe your career situation right now?", hint:"Pick the one that feels most honest, even if it's uncomfortable.", type:'choice',
+ options:[
+ {v:'stuck', l:"Stuck — I'm not sure what direction to go"},
+ {v:'searching', l:"Searching — actively looking but not getting traction"},
+ {v:'burnout', l:"Burned out — disconnected from my work"},
+ {v:'ready', l:"Ready — I know what I want and I'm ready to move"},
+ {v:'quiet', l:"Quietly dissatisfied — still showing up, but not happy"}
+ ],
+ acks:{
+ stuck:"Being stuck doesn't mean you're behind. It means you're paying attention.",
+ searching:"You're doing the hard work. The right positioning can change everything.",
+ burnout:"That's more common than people admit. Thank you for being honest.",
+ ready:"That energy is an asset. Let's make sure it's pointed in the right direction.",
+ quiet:"Quiet dissatisfaction is often the loudest signal that something needs to change."
+ }
+ },
+ { key:'employment_status', q:"What's your current employment situation?", hint:"Just the facts — this shapes how your results are framed.", type:'choice',
+ options:[
+ {v:'employed_changing', l:"Employed full-time, looking to make a change"},
+ {v:'unemployed_searching',l:"Unemployed — actively job searching"},
+ {v:'unemployed_figuring', l:"Unemployed — figuring out my direction"},
+ {v:'freelance', l:"Freelance or contract, seeking more stability"},
+ {v:'student', l:"Student or recent graduate"}
+ ],
+ acks:{
+ employed_changing:"That takes real courage — performing while planning your next move.",
+ unemployed_searching:"Job searching takes resilience. You're further along than it feels.",
+ unemployed_figuring:"This kind of intentional pause is underrated. Use this time well.",
+ freelance:"You've been building. Now it's about finding the right landing spot.",
+ student:"Starting with self-awareness is the move most people skip. You're ahead."
+ }
+ },
+ { key:'field', q:"What field or industry are you in?", hint:"This shapes your career paths and role recommendations — pick the one that fits your background best.", type:'choice',
+ options:[
+ {v:'tech_eng', l:"Tech / Software / Engineering"},
+ {v:'data_analytics', l:"Data / Analytics / AI"},
+ {v:'business_ops', l:"Business / Finance / Operations"},
+ {v:'healthcare', l:"Healthcare / Life Sciences"},
+ {v:'creative', l:"Creative / Design / Marketing"},
+ {v:'legal_policy', l:"Law / Government / Policy"},
+ {v:'education_nonprofit', l:"Education / Nonprofit / Social Impact"},
+ {v:'other', l:"Other / Career changer / Multiple fields"}
+ ],
+ acks:{
+ tech_eng:"Tech and engineering roles are in demand across every industry right now — not just Silicon Valley. Your recommendations will reflect that real landscape.",
+ data_analytics:"Data and AI roles are the fastest-growing category in the job market. Your results will focus on where this background has the most leverage.",
+ business_ops:"Business and operations roles sit at the center of every organization — where analytical thinking meets execution. Your paths will reflect that.",
+ healthcare:"Healthcare is one of the most complex — and most rewarding — career landscapes. Your results will focus on where your skills have direct value.",
+ creative:"Creative and marketing roles reward people who combine taste with analytical thinking. Your recommendations will reflect the current market for those skills.",
+ legal_policy:"Law, compliance, and policy careers reward precision and the ability to navigate complex systems. Your results will focus on that landscape.",
+ education_nonprofit:"Education and social impact careers reward people driven by something beyond a paycheck. Your results will reflect the real opportunities in this space.",
+ other:"Whether you're crossing fields or still figuring out the direction — your archetype and personalized moves still apply. Paths will stay broad so you can map them to your situation."
+ }
+ },
+ { key:'confidence_score', q:"On a scale of 1 to 10, how confident are you in your career direction?", hint:"1 = completely lost. 10 = I know exactly where I'm going.", type:'slider', min:1, max:10, def:5 },
+ { key:'misalignment_type', q:"What feels most off about your career right now?", hint:"Be specific — vague answers produce vague results.", type:'choice',
+ options:[
+ {v:'meaningless', l:"My work feels hollow or meaningless"},
+ {v:'undervalued', l:"I feel invisible or undervalued for what I bring"},
+ {v:'wrong_path', l:"I'm on the wrong path entirely and I know it"},
+ {v:'unclear', l:"I genuinely don't know what the right direction is"},
+ {v:'outgrown', l:"I've outgrown where I am and I need more"}
+ ],
+ acks:{
+ meaningless:"Meaninglessness at work isn't a luxury problem — it's a signal worth taking seriously.",
+ undervalued:"Being undervalued doesn't mean you're not valuable. It means you're in the wrong room.",
+ wrong_path:"Recognizing a wrong path is itself a form of intelligence. You're further ahead than you think.",
+ unclear:"Uncertainty about direction isn't weakness — it's an honest place to start from.",
+ outgrown:"Outgrowing your environment is a sign of growth, not dissatisfaction. Honor it."
+ }
+ },
+ { key:'primary_blocker', q:"What's your single biggest blocker right now?", hint:"Pick the one most in your way. Your results will address this directly.", type:'choice',
+ options:[
+ {v:'no_direction', l:"I don't know what direction to go"},
+ {v:'positioning', l:"My experience isn't landing with employers"},
+ {v:'skills', l:"I need specific skills or credentials I don't have"},
+ {v:'network', l:"I don't have the right connections or network"},
+ {v:'confidence', l:"I struggle with confidence or self-doubt"},
+ {v:'market_intel', l:"I don't know enough about what's available to me"}
+ ],
+ acks:{
+ no_direction:"That's the starting point for a lot of great career moves. You're not alone.",
+ positioning:"A positioning problem is a solvable problem. Your story just needs better framing.",
+ skills:"Identifying the gap is already half the work. Now it's about closing it strategically.",
+ network:"Networks are built, not found — and they're built faster than most people expect.",
+ confidence:"Confidence built from preparation outlasts confidence built from nothing.",
+ market_intel:"Information asymmetry is a real disadvantage. You're already closing it."
+ }
+ },
+ { key:'desired_outcome', q:"If everything went right from here, what would that look like?", hint:"Your honest answer here shapes your recommended career paths.", type:'choice',
+ options:[
+ {v:'change', l:"A complete career change into a new field"},
+ {v:'clarity', l:"Clarity on what I should actually be doing"},
+ {v:'growth', l:"Growth — more responsibility, income, and impact"},
+ {v:'meaningful', l:"Work that actually feels meaningful and aligned"},
+ {v:'valued', l:"To be seen and recognized for what I bring"},
+ {v:'stability', l:"Stability and a clear, predictable path forward"}
+ ],
+ acks:{
+ change:"Career changes done with intention almost always land better than ones made in desperation.",
+ clarity:"Clarity is underrated as a career goal. Without it, everything else is just noise.",
+ growth:"Ambition is a legitimate north star. Let's make sure your positioning matches it.",
+ meaningful:"Meaningful work isn't a bonus. For some people, it's a requirement. That's valid.",
+ valued:"You shouldn't have to fight to be seen. The right environment won't make you.",
+ stability:"Stability is a real, reasonable goal. There's no shame in wanting solid ground."
+ }
+ },
+ { key:'work_style', q:"What kind of work environment do you thrive in most?", hint:"This shapes the career path recommendations you receive.", type:'choice',
+ options:[
+ {v:'remote', l:"Remote — I work best independently and async"},
+ {v:'collaborative', l:"Collaborative — I thrive in a strong team"},
+ {v:'fast_paced', l:"Fast-paced — startup or high-growth environment"},
+ {v:'structured', l:"Structured — corporate with clear processes"},
+ {v:'mission', l:"Mission-driven — nonprofit or social impact"},
+ {v:'flexible', l:"Flexible — I adapt to what the role needs"}
+ ],
+ acks:{
+ remote:"Remote work rewards self-direction. That's a skill worth naming in your positioning.",
+ collaborative:"Collaboration is a differentiator in roles requiring cross-functional work.",
+ fast_paced:"High-growth environments reward adaptability and ownership. Real, marketable skills.",
+ structured:"Structure isn't a limitation — it's a preference. A completely valid one.",
+ mission:"Working inside a purpose-driven org is a legitimate and powerful career goal.",
+ flexible:"Adaptability is a genuine competitive advantage. Don't undersell it."
+ }
+ },
+ { key:'readiness_level', q:"How ready are you to take action on your career right now?", hint:"Be honest — your readiness affects the recommendations you'll get.", type:'choice',
+ options:[
+ {v:'now', l:"Ready to move immediately — I need a plan now"},
+ {v:'plan_first', l:"I need a clear plan before I act"},
+ {v:'still_figuring',l:"I'm still working out what I actually want"},
+ {v:'scared', l:"Scared, but I know something has to change"},
+ {v:'watching', l:"Watching the market before I commit"}
+ ],
+ acks:{
+ now:"That urgency is a resource. Channel it into focused, deliberate action.",
+ plan_first:"Planning before moving is smart, not slow. Let's build the plan.",
+ still_figuring:"Figuring out what you want is the work. It's not a step you can skip.",
+ scared:"Fear and readiness coexist in almost every meaningful career move. Both are telling you something real.",
+ watching:"Market awareness is smart. Just make sure it doesn't become a reason to delay indefinitely."
+ }
+ },
+ { key:'skill_stage', q:"Where are you with the skills needed for your target role?", hint:"If unsure of your target role, think about the direction you're heading.", type:'choice',
+ options:[
+ {v:'strong_current', l:"My skills are strong and current for what I want"},
+ {v:'strong_repackage', l:"My skills are strong but I'm not communicating them well"},
+ {v:'building', l:"I'm actively building new skills toward my goal"},
+ {v:'unclear_skills', l:"I'm not sure which skills matter for my goal yet"},
+ {v:'fresh_start', l:"I'm starting fresh in a new direction"}
+ ],
+ acks:{
+ strong_current:"Strong, current skills are a real asset. Now it's about making sure the market can see them.",
+ strong_repackage:"A packaging problem is one of the most solvable career problems. That's genuinely good news.",
+ building:"The discipline to build toward a goal is rare. It's also the thing that closes every gap.",
+ unclear_skills:"Not knowing which skills matter is a research problem, not a capability problem.",
+ fresh_start:"Starting fresh isn't starting from zero. You're bringing everything you've already learned."
+ }
+ }
+];
+
+// ============================================================
+// SLIDER-SPECIFIC FEEDBACK — one message per integer value (1-10)
+// ============================================================
+// Previously 4 broad buckets (low/mid_low/mid_high/high) which felt static — the
+// user complained that 1, 2, and 3 all showed the same message. Now every notch
+// has its own line so the slider feels alive.
+const SLIDER_MESSAGES = [
+ /* 1  */ "Completely lost is an honest starting point. The 9 other questions will give us shape to work with.",
+ /* 2  */ "Almost-lost. You know something feels off — that's the signal. Now let's name it.",
+ /* 3  */ "Foggy direction. The path will emerge. Trust the questions you're about to answer.",
+ /* 4  */ "Some sense of direction, but the next step still isn't clear. You're closer than you think.",
+ /* 5  */ "Middle of the road. The 5 you're missing is the 5 we'll help you build.",
+ /* 6  */ "More confident than not. The platform will help you turn this into a plan.",
+ /* 7  */ "Good direction. Your remaining work is mostly about positioning, not discovery.",
+ /* 8  */ "Strong clarity. You know what you want — let's make sure the world sees it.",
+ /* 9  */ "Real confidence. We'll focus on execution and visibility, not finding the right path.",
+ /* 10 */ "You know exactly where you're going. Let's make sure your story matches your trajectory."
+];
+// Kept for backward compat with the old 4-bucket SLIDER_FEEDBACK calls elsewhere.
+const SLIDER_FEEDBACK = {
+ low: SLIDER_MESSAGES[0],
+ mid_low: SLIDER_MESSAGES[4],
+ mid_high: SLIDER_MESSAGES[6],
+ high: "That confidence is earned. The moves you make from here matter."
+};
+function sliderFeedback(v){var i=Math.max(1,Math.min(10,parseInt(v,10)))-1;return SLIDER_MESSAGES[i]}
+
+// ============================================================
+// FIELD-SPECIFIC CAREER PATHS
+// ============================================================
+function getFieldPaths(field, typeKey){
+ const FP={
+  tech_eng:{
+   explorer:[
+    {t:"Technical Program Manager",r:"Explorers with technical backgrounds excel here — you can hold ambiguity, evaluate tradeoffs, and keep complex work moving without losing the goal."},
+    {t:"Developer Advocate / DevRel",r:"If you love both the tech and the people, DevRel lets you explore the intersection of engineering, communication, and community."},
+    {t:"Solutions Architect",r:"Your ability to see multiple angles is a natural fit for architecture roles that translate technical complexity into business value."},
+    {t:"Technical Product Manager",r:"TPM roles reward engineers who've developed strong product intuition and want to move closer to the strategy side."},
+    {t:"Engineering Manager",r:"A shift from IC to EM is a natural evolution for explorers with technical depth who find themselves energized by developing others."}
+   ],
+   builder:[
+    {t:"Software Engineer / SWE",r:"The direct path. Focus on building a portfolio of shipped projects — not just completed courses. Real output is the credential."},
+    {t:"Cloud / DevOps Engineer",r:"One of the highest-demand paths in the current market. AWS or GCP certification is the fastest credentialing route in."},
+    {t:"Data Engineer",r:"Data engineering sits at the intersection of software and analytics — a high-demand builder path with clear credential roadmaps."},
+    {t:"ML / AI Engineer",r:"If AI is your target, the path runs through foundational ML engineering. Python → modeling frameworks → deployed projects."},
+    {t:"Backend Engineer",r:"Backend roles are the most consistently available entry points. Strong fundamentals in one language plus SQL opens most doors."}
+   ],
+   pivot:[
+    {t:"Technical Product Manager",r:"TPM is one of the most accessible pivot paths for analytical professionals entering tech — your domain expertise is the differentiator."},
+    {t:"Pre-Sales / Solutions Engineer",r:"Your non-tech background becomes an asset in pre-sales — you understand the customer's world in ways pure engineers often don't."},
+    {t:"Business Systems Analyst",r:"BSA roles bridge business processes and technical systems — a natural landing spot for domain experts moving into tech."},
+    {t:"Technical Consultant",r:"Consulting lets you apply your prior domain expertise in a tech context — and get paid for the translation."},
+    {t:"Technical Writer / Documentation",r:"An overlooked pivot path that pays well and rewards people who can explain technical concepts to non-technical audiences."}
+   ],
+   accelerator:[
+    {t:"Staff / Principal Engineer",r:"The natural next level for strong ICs. Staff Engineer is about scope, organizational influence, and multiplying the team — not more code."},
+    {t:"Engineering Manager",r:"The EM path rewards experienced engineers who want to multiply their impact through others. Your track record is your pitch."},
+    {t:"Technical Architect",r:"Architecture roles reward depth and pattern recognition — both things experienced engineers have in abundance."},
+    {t:"Senior Technical PM",r:"If you want to move closer to strategy, a senior TPM role lets you leverage your engineering credibility in a cross-functional context."},
+    {t:"CTO / VP of Engineering",r:"For Accelerators with significant depth, this is the trajectory. Start by owning an engineering function, not just executing within one."}
+   ],
+   realigner:[
+    {t:"Developer Relations / Community Lead",r:"If you've burned out on pure engineering but still love the field, DevRel uses everything you've built in a more human-facing context."},
+    {t:"Engineering Leadership",r:"Realigners with technical depth often find renewed purpose in developing other engineers rather than just shipping code."},
+    {t:"Technical Educator / Bootcamp Instructor",r:"Teaching technical skills is one of the most direct ways to find meaning in accumulated expertise."},
+    {t:"Health Tech / Impact Startup",r:"Mission-driven tech startups need operators who understand both the technical reality and the business model. Realigners bridge that gap."},
+    {t:"Startup CTO (Early Stage)",r:"If you're realigning toward impact and ownership, early-stage CTO roles give you both — along with meaningful equity."}
+   ]
+  },
+  data_analytics:{
+   explorer:[
+    {t:"Business Intelligence Analyst",r:"BI sits at the crossroads of data and decision-making — a strong fit for analytical Explorers who want to see direct business impact."},
+    {t:"Data Analyst",r:"The most accessible on-ramp into the data field. SQL plus a visualization tool is the entry point; the ceiling is high."},
+    {t:"Product Analyst",r:"If you're curious about how products work, product analytics lets you combine data skills with deep product intuition."},
+    {t:"Operations Analyst",r:"Ops analytics lets you apply data skills to real operational problems — a field with enormous demand across every industry."},
+    {t:"Marketing Analyst",r:"Marketing analytics rewards Explorers who want to see how data drives campaigns, conversion, and customer behavior."}
+   ],
+   builder:[
+    {t:"Analytics Engineer",r:"Analytics engineering (dbt, Snowflake, etc.) is one of the fastest-growing and highest-paying paths in the data field right now."},
+    {t:"Data Engineer",r:"The foundation of the modern data stack. Cloud platform credentials and SQL are the on-ramp for Builders targeting this path."},
+    {t:"BI Developer",r:"Power BI, Tableau, and Looker certifications are fast, credible on-ramps for Builders targeting business intelligence development roles."},
+    {t:"Machine Learning Engineer",r:"ML engineering is the technical ceiling of the data field. Build toward it with Python, Scikit-learn, and then PyTorch or TensorFlow."},
+    {t:"Data Scientist",r:"Data science rewards people who combine statistical thinking with business problem framing. A portfolio project is worth more than most certifications."}
+   ],
+   pivot:[
+    {t:"Analytics Consultant",r:"Your prior domain expertise plus new data skills is a powerful combination — consulting is where that combination pays best."},
+    {t:"Revenue Operations Analyst",r:"RevOps bridges sales, marketing, and data — one of the strongest pivot landing spots for business or operations professionals."},
+    {t:"Product Analyst",r:"Product analytics is accessible to pivoters who can frame their prior experience as user research and behavioral insight."},
+    {t:"Business Analyst (Data-Focused)",r:"Data-forward BA roles are the most common pivot landing spots and the most consistently available entry points."},
+    {t:"Healthcare Data Analyst",r:"Domain expertise from healthcare plus data skills is one of the highest-value combinations in the current market."}
+   ],
+   accelerator:[
+    {t:"Analytics Manager / Director",r:"If you've been doing the work, the jump to managing a data team is about leading people and driving strategy — not more SQL."},
+    {t:"Senior Data Analyst / Analytics Lead",r:"Your depth of experience is the differentiator. The senior path is about scope and organizational influence, not additional credentials."},
+    {t:"AI Product Manager",r:"AI PM roles are exploding in demand. Your data fluency is the core qualification; business communication is what you already bring."},
+    {t:"Head of Data / Data Strategy",r:"For Accelerators with significant breadth, leading data strategy at the organizational level is the highest-leverage move available."},
+    {t:"Principal Data Scientist",r:"The IC ceiling in data science. Defined by the scope of problems you own and the impact you drive — not the tools you use."}
+   ],
+   realigner:[
+    {t:"AI Ethics / Responsible AI Analyst",r:"A growing field that rewards data professionals who want their work to matter at a systems level — not just a business metric."},
+    {t:"Data Strategy Consultant",r:"Consulting on data strategy lets you work across problems without being locked into one system or one organization."},
+    {t:"Data Science Educator",r:"Teaching what you know is one of the most sustainable ways to stay connected to a field while finding renewed purpose in it."},
+    {t:"Nonprofit Data Analyst",r:"Mission-driven organizations need data professionals. The salaries are lower, but the work typically scores much higher on meaning."},
+    {t:"Freelance / Independent Analytics Consultant",r:"Realigners with strong data skills often find that freelancing gives them the client selectivity and problem variety they need."}
+   ]
+  },
+  business_ops:{
+   explorer:[
+    {t:"Business Analyst",r:"BA roles expose you to multiple functions and let you identify where you want to specialize — ideal for analytical Explorers still calibrating."},
+    {t:"Operations Coordinator",r:"Ops coordination gives you end-to-end exposure to how businesses function, and a strong view of where your instincts are sharpest."},
+    {t:"Strategy & Operations Associate",r:"Strategy ops at growth companies exposes Explorers to high-variety problems — a fast way to find where you add the most value."},
+    {t:"Project Coordinator",r:"Project coordination rewards organizational instincts while keeping the domain flexible and the skills transferable across industries."},
+    {t:"Business Development Representative",r:"BDR roles expose you to how deals are structured, how pipelines are built, and what drives revenue — a strong exploratory foundation."}
+   ],
+   builder:[
+    {t:"Operations Manager",r:"Ops management rewards Builders who are systematically closing the gap between where they are and where an organization needs to go."},
+    {t:"Financial Analyst",r:"Financial analysis is one of the most structured paths in business — perfect for Builders who want a clear credential roadmap."},
+    {t:"Business Intelligence Analyst",r:"BI is the data side of business analysis — Power BI and SQL certifications are the fastest credentialing routes in."},
+    {t:"Project Manager (PMP)",r:"PMP certification is a genuine differentiator. The credential is worth pursuing alongside real project experience."},
+    {t:"Supply Chain Analyst",r:"Supply chain is one of the most data-intensive areas of operations — high demand and strong builder paths."}
+   ],
+   pivot:[
+    {t:"Operations Analyst",r:"Operations analysis is the most common bridge role — your prior domain expertise becomes insight that most ops analysts simply don't have."},
+    {t:"Business Development Manager",r:"BD rewards the combination of domain expertise and relationship skills — a strong pivot for people moving from client-facing or technical roles."},
+    {t:"Strategy Consultant",r:"Consulting lets you apply your prior world in a new context — and charge for the cross-domain translation."},
+    {t:"Revenue Operations Analyst",r:"RevOps bridges business development, marketing, and data — one of the fastest-growing and most accessible pivot paths right now."},
+    {t:"Program Manager",r:"Program management rewards pivoters who've managed complex projects informally — you're often already doing the job without the title."}
+   ],
+   accelerator:[
+    {t:"Senior Business Analyst",r:"Your depth of experience is what separates senior BAs from junior ones. This is a positioning play, not a skills gap."},
+    {t:"Director of Operations",r:"For Accelerators with operational depth, Director roles are closer than they appear. The gap is story, not skill."},
+    {t:"Chief of Staff",r:"CoS roles at growth companies are one of the highest-leverage paths for experienced operators who want C-suite exposure fast."},
+    {t:"VP of Business Development",r:"Accelerators with BD experience and strong networks are positioned for VP-level conversations — if they tell their story right."},
+    {t:"Strategy Lead / Manager",r:"Strategy roles at this level reward people who've solved real operational problems and can connect them to business outcomes."}
+   ],
+   realigner:[
+    {t:"HR Business Partner",r:"HRBPs often come from business operations backgrounds. Your cross-functional perspective and operational experience are exactly what these roles need."},
+    {t:"Operations Lead (Mission-Driven Org)",r:"Your operational skills have real value in nonprofits and social enterprises — organizations that desperately need business acumen."},
+    {t:"Organizational Development Consultant",r:"OD consulting rewards Realigners who've observed what works and what breaks in organizations — and want to fix it intentionally."},
+    {t:"Training & Development Manager",r:"If you've been the person others come to for guidance, T&D management is a natural formalization of that role."},
+    {t:"Nonprofit Operations Director",r:"Mission-driven operations leadership is a strong landing spot for experienced operators who want work that means something."}
+   ]
+  },
+  healthcare:{
+   explorer:[
+    {t:"Healthcare Analyst",r:"Healthcare analytics is one of the fastest-growing areas in the industry — a strong entry point for analytical Explorers with any healthcare background."},
+    {t:"Health IT Specialist",r:"Health IT sits at the intersection of healthcare operations and technology — a broad, exploratory domain with high demand and growing access."},
+    {t:"Population Health Analyst",r:"Population health analysis rewards data-literate Explorers who want to work on systemic problems, not just individual cases."},
+    {t:"Care Coordinator",r:"If you're drawn to direct impact, care coordination lets you see the full patient journey and identify where systems need to improve."},
+    {t:"Healthcare Operations Coordinator",r:"Ops coordination in healthcare gives you broad exposure to clinical workflows, regulatory environments, and administrative systems."}
+   ],
+   builder:[
+    {t:"Clinical Data Analyst",r:"One of the highest-demand paths in healthcare IT. SQL plus healthcare data standards (HL7, FHIR) are the credential on-ramp."},
+    {t:"Revenue Cycle Analyst",r:"Revenue cycle is a high-demand, credential-accessible path inside healthcare finance — strong builder territory with clear certification tracks."},
+    {t:"Epic / Cerner Analyst (EHR Systems)",r:"EHR system certification is one of the fastest paths into healthcare IT — and one of the most consistently available roles in the field."},
+    {t:"Health Informatics Specialist",r:"Health informatics certifications (RHIA, CDA) are structured credentialing paths for Builders targeting this domain with long-term growth potential."},
+    {t:"Healthcare Quality Improvement Analyst",r:"Quality improvement roles reward methodical Builders who can measure what's broken and execute on fixing it systematically."}
+   ],
+   pivot:[
+    {t:"Healthcare Business Analyst",r:"Non-clinical professionals with analytical skills are increasingly valued in healthcare BA roles — your outside perspective is a feature, not a liability."},
+    {t:"Healthcare Project Manager",r:"Project management in healthcare is one of the most accessible pivot paths — the PM skills transfer cleanly; the domain knowledge builds quickly."},
+    {t:"Patient Experience Analyst",r:"Patient experience teams reward people with both empathy and data skills — a strong combination for pivoters from human-centered fields."},
+    {t:"Healthcare Consultant",r:"Consulting firms in healthcare need people who can translate between clinical reality and business strategy. Pivoters often fit this perfectly."},
+    {t:"Pharmaceutical Operations Analyst",r:"Pharma operations is accessible to business and science pivoters — especially those with any background in research or analytical environments."}
+   ],
+   accelerator:[
+    {t:"Healthcare Analytics Manager",r:"Your experience positions you for management — the jump is about leading people and driving strategy, not new technical credentials."},
+    {t:"Director of Healthcare Operations",r:"Accelerators with significant operational depth in healthcare are positioned for director-level conversations. Your track record is the credential."},
+    {t:"Health IT Program Manager",r:"Senior program management in health IT rewards operators who understand both the technology and the clinical context — your combination is the differentiator."},
+    {t:"Population Health Director",r:"Population health leadership rewards professionals who can connect clinical data to policy and systemic outcomes — a high-impact trajectory."},
+    {t:"Chief Operating Officer (Regional Health System)",r:"For Accelerators with deep operational experience, COO roles at regional health systems are achievable with the right positioning of your track record."}
+   ],
+   realigner:[
+    {t:"Patient Advocacy / Healthcare Policy",r:"Policy and advocacy work lets you fix the system rather than operate within it — a powerful reorientation for Realigners who've lost meaning in execution."},
+    {t:"Healthcare Nonprofit Operations",r:"Community health organizations offer mission-aligned work for Realigners with operational experience who want their work to matter more directly."},
+    {t:"Health Tech / Digital Health Startup",r:"Mission-driven health tech companies need operators who understand both the clinical reality and the business model. Realigners bridge that gap."},
+    {t:"Healthcare Educator / Clinical Trainer",r:"If your meaning comes from helping others grow, clinical education and training programs are a direct application of your healthcare expertise."},
+    {t:"Global Health Analyst",r:"For Realigners drawn to broader impact, global health organizations (WHO, USAID) reward operational and analytical experience from the healthcare sector."}
+   ]
+  },
+  creative:{
+   explorer:[
+    {t:"Content Strategist",r:"Content strategy is the analytical side of creative work — a strong fit for Explorers who think in systems and structure, not just ideas."},
+    {t:"Brand Strategist",r:"Brand strategy rewards Explorers with strong aesthetic instincts and the ability to see how visual identity connects to business positioning."},
+    {t:"UX Researcher",r:"UX research rewards Explorers who are genuinely curious about how people think and behave — high demand, high meaning, and growing access."},
+    {t:"Marketing Coordinator",r:"Marketing coordination gives Explorers broad exposure across campaigns, channels, and analytics — a strong starting point for finding your specialty."},
+    {t:"Social Media Strategist",r:"Social strategy blends creative instinct with analytical thinking — a field that rewards platform-native thinkers and early movers."}
+   ],
+   builder:[
+    {t:"UX / UI Designer",r:"One of the most structured credentialing paths in creative fields. Google UX Certificate plus a real portfolio is the standard on-ramp."},
+    {t:"SEO / Growth Marketing Specialist",r:"Growth marketing credentials (HubSpot, Google Analytics) are fast and credible. Builders with analytical instincts excel here."},
+    {t:"Motion Designer",r:"Motion design is high-demand and undercrowded. After Effects and Figma skills are the entry point; a strong portfolio is the differentiator."},
+    {t:"Copywriter / Content Creator",r:"Content creation is credential-light — but competitive. A portfolio of real, published work is the only credential that matters in this path."},
+    {t:"Art Director (Junior)",r:"If you're building toward creative direction, entry AD roles at agencies are the fastest path. Your portfolio is your application."}
+   ],
+   pivot:[
+    {t:"Creative Strategist",r:"Creative strategy roles value people who can bridge analytical and creative thinking — a natural pivot for left-brained professionals entering the creative space."},
+    {t:"Creative Project Manager",r:"If you're coming from project management into a creative environment, you bring something most creatives don't: process discipline and structured delivery."},
+    {t:"Product Designer",r:"Many strong product designers came from other fields. Your prior domain context is user research you already have — and that's the rarest input in design."},
+    {t:"Brand Consultant",r:"Consulting lets you apply your prior world's knowledge in a creative context — helping brands understand the audience you used to be."},
+    {t:"Marketing Manager (Industry Expert)",r:"Pivoting into marketing from a field you know deeply gives you a contextual edge most marketers can't buy. Lead with that."}
+   ],
+   accelerator:[
+    {t:"Creative Director",r:"Creative direction rewards Accelerators who have both the aesthetic vision and the leadership experience to run a team and own a brand."},
+    {t:"Head of Content / Content Lead",r:"Senior content leadership is about strategy, voice, and editorial judgment — all things Accelerators with strong portfolios already bring."},
+    {t:"Brand Director",r:"Brand directors own the full visual and strategic identity of an organization — a high-impact role for Accelerators with brand and leadership depth."},
+    {t:"VP of Marketing",r:"Marketing leadership rewards Accelerators who can connect creative quality to measurable business outcomes. If you have both, you're ready for this conversation."},
+    {t:"Design Lead / Principal Designer",r:"For design Accelerators, the Principal path is defined by scope, influence, and systems-level thinking — not additional tool mastery."}
+   ],
+   realigner:[
+    {t:"Independent Creative Consultant",r:"Freelance creative consulting lets you choose your clients and work on things that genuinely inspire you — the autonomy most Realigners need."},
+    {t:"UX Writer / Content Designer",r:"If you love writing and want your work to matter to users, UX writing is a growing field that rewards clarity, empathy, and precision."},
+    {t:"Creative Director (Nonprofit / Mission-Driven)",r:"Mission-aligned organizations need creative leadership. The salaries are lower; the purpose is significantly higher for many Realigners."},
+    {t:"Creative Educator / Workshop Facilitator",r:"Teaching creative skills — in person or online — is one of the most rewarding paths for Realigners who've built real expertise."},
+    {t:"Founder / Creative Studio",r:"For Realigners with an entrepreneurial instinct, starting a boutique creative studio is a legitimate and increasingly viable path."}
+   ]
+  },
+  legal_policy:{
+   explorer:[
+    {t:"Policy Analyst",r:"Policy analysis rewards Explorers with a civic instinct and strong research and communication skills — a broad, high-meaning field."},
+    {t:"Legal Operations Analyst",r:"Legal ops sits at the intersection of law and business process — a growing area that rewards analytically-minded Explorers."},
+    {t:"Compliance Coordinator",r:"Compliance coordination is a structured entry point for Explorers interested in regulatory environments and risk management."},
+    {t:"Government Relations Coordinator",r:"GR work rewards people who can navigate institutions, build relationships, and communicate complex issues to non-expert audiences."},
+    {t:"Paralegal / Legal Analyst",r:"Paralegal roles provide deep exposure to legal processes — a strong foundation for Explorers deciding whether to specialize or pursue law further."}
+   ],
+   builder:[
+    {t:"Compliance Officer",r:"Compliance certifications (CRCM, CFE, CCEP) are structured and credentialed — a strong builder path with clear ROI and consistent demand."},
+    {t:"Privacy / Data Compliance Analyst",r:"CIPP/US and CIPP/E certifications are in extremely high demand. Privacy compliance is one of the fastest-growing compliance specialties right now."},
+    {t:"Regulatory Affairs Specialist",r:"Regulatory affairs credentials (RAC) are well-defined. Healthcare and pharma are the highest-demand sectors for this path."},
+    {t:"Contract Analyst",r:"Contract management certifications (CPCM, CCP) are structured and directly applicable — a fast track for Builders with legal or business backgrounds."},
+    {t:"Risk Analyst",r:"Enterprise risk certifications (FRM, CRMA) are well-recognized. Builders with analytical instincts and regulatory interest land here consistently."}
+   ],
+   pivot:[
+    {t:"Legal Operations Manager",r:"Legal ops is one of the most accessible paths for non-lawyers entering the legal field — business operations skills translate directly."},
+    {t:"Compliance Consultant",r:"Your prior industry expertise plus compliance knowledge is a powerful combination. Consultants with domain context command a premium."},
+    {t:"Regulatory Project Manager",r:"Regulatory PM roles reward pivoters with project management discipline who are building industry-specific regulatory knowledge."},
+    {t:"Policy Researcher / Think Tank Analyst",r:"Think tanks and policy organizations actively recruit people with real-world industry experience — your non-policy background is often an asset."},
+    {t:"Government Affairs Analyst",r:"If you're pivoting from business or policy into advocacy, your external perspective on an industry is what organizations hire for."}
+   ],
+   accelerator:[
+    {t:"Chief Compliance Officer",r:"CCO roles are the natural ceiling for experienced compliance professionals. The path runs through documented impact and organizational credibility."},
+    {t:"Director of Legal Operations",r:"Legal ops director roles are growing rapidly at companies with large legal teams — Accelerators with both legal and business depth are the prime candidates."},
+    {t:"VP of Government Relations",r:"Senior GR roles reward professionals with extensive relationship networks and a documented track record of policy influence."},
+    {t:"Regulatory Affairs Director",r:"Regulatory directors in pharma, healthcare, and financial services reward Accelerators with deep domain expertise and established agency relationships."},
+    {t:"General Counsel (Mid-Market)",r:"For licensed attorneys who are Accelerators, General Counsel positions at mid-market companies are achievable with the right positioning of your experience."}
+   ],
+   realigner:[
+    {t:"Public Interest / Nonprofit Legal",r:"Public interest law and legal aid organizations offer mission-aligned work for Realigners who've lost meaning in commercial practice."},
+    {t:"Policy Advocate / Advocacy Organization",r:"Policy advocacy roles at nonprofits let you use your legal and policy expertise for causes you actually care about."},
+    {t:"Ethics & Integrity Officer",r:"Corporate ethics roles reward legal professionals who want their work to shape how organizations actually behave — not just how they comply."},
+    {t:"International Development / NGO",r:"International development organizations need legal and policy professionals with real-world experience. A strong fit for globally-oriented Realigners."},
+    {t:"Legal Educator / Law School Admin",r:"Teaching law or leading law school programs rewards Realigners who've built deep expertise and find meaning in passing it on to the next generation."}
+   ]
+  },
+  education_nonprofit:{
+   explorer:[
+    {t:"Program Coordinator",r:"Program coordination is one of the most accessible entry points into nonprofits and education — broad exposure, meaningful work, and transferable skills."},
+    {t:"Community Outreach Coordinator",r:"Community outreach rewards people-centered Explorers who can build relationships and translate organizational goals into real community impact."},
+    {t:"Education Policy Analyst",r:"Education policy sits at the intersection of research, advocacy, and institutional change — a strong fit for analytically-minded Explorers with a civic instinct."},
+    {t:"Curriculum Developer",r:"Curriculum development rewards Explorers who want to shape how people learn — growing opportunities in both formal education and corporate L&D."},
+    {t:"Grant Research Analyst",r:"Grant research rewards Explorers who are strong researchers with an instinct for aligning organizational needs with funder priorities."}
+   ],
+   builder:[
+    {t:"Instructional Designer",r:"Instructional design certifications (ATD, eLearning Guild) are well-structured. Corporate L&D is one of the highest-paying paths in this field."},
+    {t:"Nonprofit Data Analyst",r:"Data skills in nonprofits are in short supply — your investment in technical skills translates to outsize positioning and impact in this sector."},
+    {t:"Grant Writer",r:"Grant writing is credential-accessible and high-demand. A portfolio of funded proposals is worth more than any certification."},
+    {t:"Program Evaluator",r:"Program evaluation rewards Builders with both research methodology skills and a commitment to understanding what actually works and what doesn't."},
+    {t:"Development / Fundraising Associate",r:"Fundraising associates who combine relationship skills with data literacy are increasingly rare — and increasingly valuable to nonprofits."}
+   ],
+   pivot:[
+    {t:"Nonprofit Operations Manager",r:"Pivoters from business operations are exactly what nonprofits need — organizations that run on mission often struggle with the basics of efficient operation."},
+    {t:"Corporate Social Responsibility Analyst",r:"CSR roles reward pivoters who understand business AND care about impact — a growing field as companies face increasing accountability for social outcomes."},
+    {t:"Education Technology Specialist",r:"Ed tech actively seeks people who understand both pedagogy and product — your prior domain context is often directly applicable."},
+    {t:"Social Enterprise Consultant",r:"Social enterprise consulting lets you apply private-sector skills in mission-aligned contexts — a natural landing spot for business-world pivoters."},
+    {t:"Foundation Program Officer",r:"Your prior industry expertise is exactly what program officers who evaluate sector-specific grants need. Competitive, but your background is the differentiator."}
+   ],
+   accelerator:[
+    {t:"Executive Director / Nonprofit Leadership",r:"If you have depth and impact in this sector, ED roles are the natural next step. Board relationships and fundraising track record are the keys."},
+    {t:"Director of Programs",r:"Program directors at large nonprofits own the full program lifecycle — your experience is your credential for this level of conversation."},
+    {t:"Director of Development / VP of Advancement",r:"Senior fundraising leadership rewards Accelerators who can combine relationship depth with strategic donor cultivation and measurable growth."},
+    {t:"Chief of Staff (Nonprofit / Education)",r:"CoS roles at complex organizations reward experienced operators who can support executive leadership and manage cross-functional priorities."},
+    {t:"Education Reform / Policy Leadership",r:"For Accelerators with deep sector experience, leadership roles in policy organizations, charter networks, or government are achievable."}
+   ],
+   realigner:[
+    {t:"Facilitator / Trainer (Independent)",r:"Many Realigners find deep meaning in facilitation and training — using your expertise to develop others, on your own terms, at your own pace."},
+    {t:"Founder / Social Enterprise",r:"Realigners with nonprofit or education experience who want to create something of their own often have exactly the right combination of mission-alignment and operational knowledge."},
+    {t:"Community College / Workforce Development",r:"Community college and workforce development programs offer mission-aligned teaching and program development roles for Realigners with industry experience."},
+    {t:"Impact Investor / Foundation Associate",r:"If you want to work on the funding side of impact, foundation associate and impact investing roles reward sector knowledge and strategic thinking."},
+    {t:"International NGO / Global Development",r:"International development organizations value sector expertise paired with operational capability — a strong fit for globally-oriented Realigners."}
+   ]
+  },
+  other:{
+   explorer:[
+    {t:"Business Analyst",r:"BA roles are field-agnostic and reward analytical curiosity — a strong exploratory base from which to specialize in any direction."},
+    {t:"Operations Coordinator",r:"Ops roles exist in every industry and provide broad exposure — ideal for Explorers still calibrating their direction."},
+    {t:"Research Analyst",r:"Research roles reward Explorers who want to go deep before going wide — a strong foundation for any field you ultimately choose."},
+    {t:"Project Coordinator",r:"Project coordination transfers across any field you ultimately choose — a strong holding pattern while you clarify your direction."},
+    {t:"Marketing Coordinator",r:"Marketing roles are available across almost every industry and reward people who can combine creative and analytical thinking."}
+   ],
+   builder:[
+    {t:"Data Analyst",r:"Data skills are in demand in every industry. SQL plus a visualization tool is the fastest credentialing path regardless of field."},
+    {t:"Operations Manager",r:"Ops management is field-agnostic and rewards Builders who are systematically closing skill and experience gaps."},
+    {t:"Project Manager",r:"Project management certifications (PMP, CAPM) transfer across every industry — a strong builder path for any field."},
+    {t:"Business Development Representative",r:"BDR roles exist in every sector and build the pipeline, communication, and relationship skills that compound across a career."},
+    {t:"Training & Development Specialist",r:"L&D roles are field-agnostic and reward Builders who want to close the gap between where they are and where they want to go."}
+   ],
+   pivot:[
+    {t:"Business Analyst",r:"BA roles are one of the most common and successful pivot landing spots — field-agnostic, skill-transferable, and consistently available."},
+    {t:"Operations Analyst",r:"Operations analysis is a strong bridge role — your prior domain expertise becomes context that most analysts don't have."},
+    {t:"Program Manager",r:"Program management rewards pivoters who've managed complexity informally — you're often already doing the job without the title."},
+    {t:"Consultant",r:"Consulting rewards people who've done real work in real fields. Your cross-domain experience is a feature, not a liability."},
+    {t:"Business Development",r:"BD rewards people who can connect dots across domains. Your pivot story can be a compelling selling point in the right hands."}
+   ],
+   accelerator:[
+    {t:"Senior Analyst / Team Lead",r:"Whatever your field, the senior path rewards Accelerators who can demonstrate scope, measurable impact, and cross-functional influence."},
+    {t:"Operations Manager / Director",r:"Operations leadership is one of the most field-portable Accelerator paths — your depth translates regardless of industry."},
+    {t:"Chief of Staff",r:"CoS roles at growth companies reward experienced operators regardless of their specific domain background."},
+    {t:"Strategy Consultant",r:"For Accelerators with real-world experience in any field, strategy consulting is an achievable and high-leverage next chapter."},
+    {t:"Business Development Manager",r:"BD management rewards Accelerators with relationship depth and domain expertise — available across every field."}
+   ],
+   realigner:[
+    {t:"Mission-Aligned Operations Role",r:"Many organizations across all sectors seek operators who bring both professional skill and personal conviction. You're a strong candidate across many fields."},
+    {t:"Independent Consultant",r:"Realigners with strong expertise often find that independent consulting gives them the client selectivity and problem variety they need."},
+    {t:"Training & Development",r:"T&D is a natural path for Realigners who want to pass on what they've learned in a context that feels meaningful."},
+    {t:"Nonprofit / Social Enterprise",r:"If meaning is the driver, mission-driven organizations in every sector need experienced professionals from the private and public worlds."},
+    {t:"Founder / Entrepreneur",r:"Many Realigners eventually find that the right answer is to build the thing that should exist. Your experience is your unfair advantage."}
+   ]
+  }
+ };
+ const fieldData = FP[field] || FP.other;
+ return (fieldData[typeKey] || FP.other.explorer).slice(0,5);
+}
+
+// ============================================================
+// PERSONALIZATION ENGINE — context layer on top of archetypes
+// ============================================================
+function getPersonalizedContext(a){
+ const ctx = { situationNote:'', extraMoves:[], extraGap:null, statementSuffix:'' };
+
+ // Work-authorization and career-gap personalization were removed when the
+ // quiz was trimmed from 13 → 10 questions. Those depth layers now live in
+ // the paid Profile Assessment on platform.html, which collects more detail.
+
+ if(false){
+   // placeholder so the historical else-if chains below stay grammatical
+   ctx.statementSuffix += "";
+ }
+
+ // ── RECENT GRADUATE ─────────────────────────────────────────
+ if(a.employment_status === 'student'){
+   ctx.extraMoves.push("Your internships, capstone projects, and academic work are your professional experience — treat them that way. Quantify everything: 'Led a 4-person team on a capstone analysis that identified $200K in potential cost savings' is stronger than 'completed group project.' If you don't have those numbers, estimate them with reasonable assumptions and note that. Employers hiring recent grads are evaluating potential — show them evidence of it.");
+ }
+
+ // ── CAREER CHANGER WITHOUT MATCHING CREDENTIALS ─────────────
+ if(a.skill_stage === 'fresh_start' && a.misalignment_type === 'wrong_path'){
+   ctx.extraMoves.push("A non-traditional background in your target field is increasingly common — but it requires a portfolio of demonstrated capability to substitute for a credential. One real project with a real output (a dashboard, an analysis, a system you built or improved) is worth more than most certifications. Build one thing you can show, point to it in every application, and let the work make the argument your resume can't yet.");
+ }
+
+ // ── FIELD-SPECIFIC MOVE ──────────────────────────────────────
+ const FIELD_MOVES = {
+   tech_eng:"Build a GitHub portfolio with at least 2 pinned projects that demonstrate your target skillset. Hiring managers in tech review GitHub before they finish reading your resume. A working project — even a simple one — signals capability more credibly than a bullet point.",
+   data_analytics:"Build one end-to-end portfolio project: raw data → cleaning → analysis → visualization → insight. Host it on GitHub or Tableau Public. It is the most effective credential in data, full stop — and it's completely free to build.",
+   business_ops:"Quantify 3 specific business outcomes you've driven — in dollars saved, percentage improvement, or time reduced. If you don't have hard numbers, use reasonable estimates with clearly stated assumptions. Results language is what separates high-response resumes from ignored ones.",
+   healthcare:"Get familiar with HIPAA, HL7, and FHIR basics if you haven't already. Healthcare employers expect data and ops professionals to understand the regulatory and interoperability landscape — not at a technical level, but at a working fluency level.",
+   creative:"Your portfolio IS your application in creative fields — it should be updated and live before your resume is. Include 3–5 pieces that show your best work AND your thinking process, not just the output. The process is what distinguishes a senior creative from a junior one.",
+   legal_policy:"Develop a regulatory or compliance niche if you haven't already. Being 'the person who knows [specific regulation or compliance area] inside-out' is a far more powerful market position than being generically qualified across the field.",
+   education_nonprofit:"Build a portfolio of measurable impact: programs you've launched, grants you've won, students or communities affected. Mission-driven organizations want proof of real-world change — not just good intentions or a passion statement.",
+   other:null
+ };
+ const fieldMove = FIELD_MOVES[a.field];
+ if(fieldMove) ctx.extraMoves.unshift(fieldMove);
+
+ return ctx;
+}
+
+// ============================================================
+// GAP LIBRARY (6 gap areas)
+// ============================================================
+const GAPS = {
+ no_direction:{ t:"Career Direction Clarity", d:"You need a clearer picture of the roles, industries, and environments that align with your strengths and values. Without direction, even the best execution goes to the wrong place." },
+ positioning:{ t:"Resume & LinkedIn Positioning", d:"Your current materials may not be telling the strongest version of your story. Reframing around measurable impact — not duties — can dramatically change how employers respond." },
+ skills:{ t:"Skill Development & Credentialing", d:"There's a specific credential, tool, or capability gap between you and your target role. Good news: it's identifiable, closeable, and often faster to close than you expect." },
+ network:{ t:"Networking & Relationship Strategy", d:"Most roles are filled through relationships. Your next opportunity may be one conversation away — but only if you're having the right conversations with the right people." },
+ confidence:{ t:"Interview Preparation & Confidence", d:"Getting the interview is only half the battle. A repeatable framework for telling your story can be the difference between an offer and a polite pass." },
+ market_intel:{ t:"Job Search Strategy & Market Intelligence", d:"A scattered search produces scattered results. A targeted approach — knowing where to apply, when, and exactly what to say — is a genuine force multiplier." }
+};
+
+// ============================================================
+// CAREER TYPES — full output per type
+// ============================================================
+const TYPES = {
+ explorer:{
+ icon:'', name:'The Explorer', tag:"You're not lost. You're calibrating.",
+ desc:"You're in an honest period of self-examination, and that takes more courage than most people give it credit for. The Explorer isn't someone who's failed — they're someone who refuses to commit to the wrong path. The questions you're asking are the right ones. Now it's time to act on them.",
+ defaultGaps:['no_direction','market_intel','positioning'],
+ moves:[
+ "Complete a career energy audit: list 10 tasks, projects, or moments from your past that genuinely energized you — then look for patterns in what they share.",
+ "Research 3 roles that sit at the intersection of those patterns. Read 5 real job descriptions for each and notice which language excites you.",
+ "Schedule 2 informational interviews with people working in those roles before the end of this month. Ask about their day-to-day, not their résumé."
+ ],
+ paths:[
+ {t:"Business Analyst", r:"Your analytical curiosity and willingness to explore problems makes you a natural fit. BA roles live at the intersection of data, strategy, and communication."},
+ {t:"Operations Coordinator", r:"Your ability to observe systems and notice what's not working is exactly what ops teams need. A strong entry point into process-focused work."},
+ {t:"Project Coordinator", r:"If you're still calibrating on specialization, project coordination lets you apply organizational skills across many domains."},
+ {t:"Marketing Coordinator", r:"Marketing rewards people who ask 'why' and test hypotheses. Your exploratory mindset is a genuine asset here."},
+ {t:"HR Generalist", r:"HR is fundamentally a people-intelligence role. Your empathy and desire to understand what drives people is a strong foundation."},
+ {t:"Program Manager", r:"Program management rewards people who think in systems and can manage complexity across workstreams."},
+ {t:"Training & Development Specialist", r:"T&D rewards people who care about how others grow — a natural fit for someone exploring their own development."},
+ {t:"Business Development", r:"BD rewards curious people who connect dots across industries. Your exploratory mindset translates directly into client conversations."}
+ ],
+ stmt:"I am an Explorer — I'm in an intentional period of career calibration, honest about where I am and clear that I deserve a direction that actually fits. My next move is to complete a structured career audit, conduct targeted informational interviews, and identify the role where my strengths and real interests intersect.",
+ close:"The fact that you're here — asking real questions instead of sleepwalking into the next thing — already puts you ahead of most. The direction is coming. Trust the process."
+ },
+ builder:{
+ icon:'', name:'The Builder', tag:"You know the destination. You need the road.",
+ desc:"You have clarity on the direction — what you're missing is the infrastructure to get there. The Builder is disciplined, goal-oriented, and willing to do the work. The problem isn't ambition. It's the gap between where you are and where the target role requires you to be. That gap is closeable.",
+ defaultGaps:['skills','positioning','confidence'],
+ moves:[
+ "Identify the 3 specific credential or skill gaps between your current profile and your target role's job descriptions. Write them down explicitly — vague gaps don't close.",
+ "Build one concrete portfolio piece that demonstrates your target skill. Something you can show in an interview, not just describe.",
+ "Rewrite your LinkedIn headline for the role you want, not the one you have. Position for the destination, not the current stop."
+ ],
+ paths:[
+ {t:"Data Analyst", r:"One of the most credential-accessible paths in the current market. Your willingness to build skills is your biggest competitive advantage."},
+ {t:"Business Intelligence Analyst", r:"BI analysts translate data into decisions. Power BI and SQL certifications are achievable on-ramps within months."},
+ {t:"Project Manager", r:"Project management rewards people who build systems and execute. PMP or CAPM certifications signal seriousness to hiring managers."},
+ {t:"Operations Manager", r:"Where technical understanding meets business execution. Your build mindset is a core qualification — not a bonus."},
+ {t:"Product Manager", r:"Product is a destination role that rewards methodical skill-building. Build toward it deliberately through adjacent roles."},
+ {t:"Program Manager", r:"Program management lets you build cross-functional influence while applying a structured, goal-oriented approach."},
+ {t:"Training & Development Specialist", r:"If you've built expertise, T&D lets you build capability in others — a natural extension for systematic thinkers."},
+ {t:"Business Development", r:"BD rewards people who can build relationships and demonstrate measurable value. Builders excel at structured pipelines."}
+ ],
+ stmt:"I am a Builder — I have a clear destination and I'm closing the gap between where I am and where I'm going. My next move is to build the credentials, portfolio evidence, and positioning that make my target role a real and near-term outcome.",
+ close:"You've already done the hardest part: you know what you want. Everything from here is execution — and you were built for that."
+ },
+ pivot:{
+ icon:'', name:'The Pivot', tag:"You're not switching. You're leveling up.",
+ desc:"You're not running away from something — you're running toward something better. The Pivot is one of the most powerful career moves a professional can make, and the people who do it with intention almost always come out ahead of those who never had the courage to try.",
+ defaultGaps:['positioning','network','confidence'],
+ moves:[
+ "Write your bridge narrative: in 3 sentences, connect your previous experience to your new direction in a way that makes the transition feel intentional — not random.",
+ "Identify 5 people already working in your target field and send a specific, non-generic outreach message to each. Ask one real question per message.",
+ "Apply to 3 'bridge roles' that require skills from both your current background and your new direction — roles that don't require you to start over."
+ ],
+ paths:[
+ {t:"Business Development", r:"BD rewards people who can connect dots across industries. Your prior experience is domain expertise — a feature, not a liability."},
+ {t:"Operations Analyst", r:"Operations analysis bridges almost every industry. Your transferable skills in process-thinking land here cleanly."},
+ {t:"Product Manager", r:"Product management rewards people who've lived the problem. Your prior experience gives you user empathy that can't be taught."},
+ {t:"Consultant", r:"Consulting values people who've actually done the work. Your cross-domain experience is an asset to clients needing a fresh perspective."},
+ {t:"Program Manager", r:"Program management rewards people who can manage complexity. A pivot here often reads as a natural evolution — not a break."},
+ {t:"Training & Development Specialist", r:"T&D rewards people who've been in the work and can help others navigate it. Your experience translates directly into credibility."},
+ {t:"Strategy Consultant", r:"Pivots into strategy work best when paired with operational experience from your prior field — you already have it."},
+ {t:"Business Analyst", r:"BA roles let pivoters apply analytical strengths in a new domain while reusing their prior context."}
+ ],
+ stmt:"I am a Pivot — I'm making a deliberate, strategic move from my current path to one that better reflects what I'm actually capable of. My next move is to craft a clear bridge narrative, build relationships in my target field, and apply with precision to roles that value what I already bring.",
+ close:"Pivots made with intention almost always land better than ones made in desperation. You're making a smart move. See it through."
+ },
+ accelerator:{
+ icon:'', name:'The Accelerator', tag:"You've got the experience. The market just hasn't seen it yet.",
+ desc:"You have the experience. You have the proof. The market just hasn't caught up to what you bring — and that's a positioning problem, not a capabilities problem. The Accelerator doesn't need more skills. They need better framing, cleaner language, and the right rooms.",
+ defaultGaps:['positioning','network','market_intel'],
+ moves:[
+ "Identify your 3 strongest proof points — the moments where your work produced a specific, measurable result. Write each in XYZ format: 'Did X by doing Y, which resulted in Z.'",
+ "Rewrite your resume summary and top 3 bullet points around those proof points. Remove duties. Replace them with results. Every line should answer: so what?",
+ "Activate 3 warm contacts this week with a concise, specific message about the type of role you're pursuing. Warm outreach converts at 5–10× the rate of cold applications."
+ ],
+ paths:[
+ {t:"Senior Business Analyst", r:"Your depth of experience is what separates senior BAs from junior ones. This is a positioning play, not a skills gap."},
+ {t:"Operations Manager", r:"You've been doing the work. Now it's time to own the room. Your track record makes this a realistic near-term target."},
+ {t:"Strategy Consultant", r:"Strategy consulting values people who've solved real problems in real organizations. You belong in this conversation."},
+ {t:"Business Development Manager", r:"BDM roles reward relationship builders with domain expertise. Your existing network and experience are your competitive advantage."},
+ {t:"Data Analytics Manager", r:"If analytics is in your background, the jump to manager is about positioning your leadership story — not adding new skills."},
+ {t:"Director of Operations", r:"For Accelerators with significant operational depth, Director roles are often closer than they appear. The gap is story, not skill."},
+ {t:"Program Manager", r:"Senior program management roles reward operators who've delivered. Your impact record qualifies you for this level."},
+ {t:"Training & Development Lead", r:"If you've led people and delivered results, T&D leadership is a natural conversion of your experience into systematic capability-building."}
+ ],
+ stmt:"I am an Accelerator — I have the experience, the track record, and the proof points. What I'm building now is the positioning, visibility, and network to match what I already bring. My next move is to reframe my story around measurable impact and put it in front of the right people.",
+ close:"The market rewards people who know how to tell their story. You have the receipts. Now it's time to show them."
+ },
+ realigner:{
+ icon:'', name:'The Realigner', tag:"The work changed you. Now your career needs to catch up.",
+ desc:"Something shifted — in you, in the work, or in both. The Realigner isn't someone who made a mistake. They're someone who grew. And growth that outpaces your current environment is not a problem — it's a signal. One worth following.",
+ defaultGaps:['no_direction','positioning','network'],
+ moves:[
+ "Define what alignment actually looks like for you — write down 5 non-negotiables for your next role. These become your filter. Every opportunity goes through it.",
+ "Audit your network: identify 3 people in your circle already doing work that feels meaningful to you. Reach out this week — not to ask for a job, but to understand how they got there.",
+ "Research 3 companies whose mission genuinely resonates with you. Read their job boards, understand their team structure, and apply with a targeted, honest cover letter."
+ ],
+ paths:[
+ {t:"Operations Analyst", r:"Operations analysis rewards people who've observed systems and want to improve them. Your experience gives you context most new analysts lack."},
+ {t:"HR Business Partner", r:"HRBPs are often people who've worked in the business, not just in HR. Your cross-functional perspective is a genuine differentiator."},
+ {t:"Training & Development Specialist", r:"T&D rewards people who care about how others grow. If your work changed you, you have a real gift to offer people navigating similar transitions."},
+ {t:"Program Manager", r:"Program management is a natural landing for Realigners — it rewards experience, emotional intelligence, and the ability to navigate complexity with maturity."},
+ {t:"Nonprofit / Social Impact Operations", r:"If meaning is the driver, mission-driven organizations need people with real-world operational experience. You qualify."},
+ {t:"Business Analyst", r:"BA roles reward analytical thinking and the ability to translate complex problems into clear solutions — transferable across industries."},
+ {t:"Business Development", r:"BD in mission-driven orgs rewards people with both operational chops and authentic conviction. Realigners often shine here."},
+ {t:"Strategy Consultant", r:"For Realigners with significant experience, strategy work in industries you care about can be a powerful next chapter."}
+ ],
+ stmt:"I am a Realigner — my skills are real, my experience is transferable, and I'm intentionally moving toward work that fits who I've become. My next move is to define my non-negotiables, research aligned opportunities, and pursue them with a clear, honest story.",
+ close:"Growing beyond your environment isn't a failure — it's a sign. What comes next will reflect who you actually are now."
+ }
+};
+
+// ============================================================
+// SCORING ALGORITHM
+// ============================================================
+function scoreAnswers(a){
+ const s = {explorer:0, builder:0, pivot:0, accelerator:0, realigner:0};
+ // Q1
+ ({stuck:()=>s.explorer+=2, searching:()=>s.accelerator+=1, burnout:()=>s.realigner+=2,
+ ready:()=>{s.pivot+=1;s.explorer+=1}, quiet:()=>{s.realigner+=1;s.pivot+=1}}[a.current_state]||(()=>{}))();
+ // Q3
+ const c = parseInt(a.confidence_score)||5;
+ if(c<=3) s.explorer+=2;
+ else if(c<=5) s.explorer+=1;
+ else if(c<=7) {s.builder+=1; s.pivot+=1}
+ else s.accelerator+=2;
+ // Q5
+ ({meaningless:()=>s.realigner+=2, undervalued:()=>s.accelerator+=1, wrong_path:()=>s.pivot+=2,
+ unclear:()=>s.explorer+=2, outgrown:()=>{s.realigner+=1;s.pivot+=1}}[a.misalignment_type]||(()=>{}))();
+ // Q6
+ ({no_direction:()=>s.explorer+=2, positioning:()=>s.accelerator+=2, skills:()=>s.builder+=2,
+ network:()=>{s.accelerator+=1;s.builder+=1}, confidence:()=>s.builder+=1,
+ market_intel:()=>{s.accelerator+=1;s.explorer+=1}}[a.primary_blocker]||(()=>{}))();
+ // Q7
+ ({change:()=>s.pivot+=2, clarity:()=>s.explorer+=1, growth:()=>{s.builder+=1;s.accelerator+=1},
+ meaningful:()=>{s.realigner+=1;s.pivot+=1}}[a.desired_outcome]||(()=>{}))();
+ // Q10
+ ({strong_current:()=>s.accelerator+=1, strong_repackage:()=>s.accelerator+=2,
+ building:()=>s.builder+=2, unclear_skills:()=>s.explorer+=1,
+ fresh_start:()=>s.pivot+=2}[a.skill_stage]||(()=>{}))();
+ return Object.entries(s).sort((a,b)=>b[1]-a[1])[0][0];
+}
+
+// ============================================================
+// GAP RESOLUTION — promote blocker to top
+// ============================================================
+function resolveGaps(typeKey, blocker){
+ let g = [...TYPES[typeKey].defaultGaps];
+ if(blocker && GAPS[blocker]){
+ g = g.filter(x=>x!==blocker);
+ g.unshift(blocker);
+ }
+ return g.slice(0,3).map(k=>({key:k,...GAPS[k]}));
+}
+
+// ============================================================
+// PATH RESOLUTION — promote based on Q7
+// ============================================================
+function resolvePaths(typeKey, outcome, field){
+ let p = (field && field !== 'other') ? getFieldPaths(field, typeKey) : [...TYPES[typeKey].paths];
+ const promote = (kw)=>{
+ const idx = p.findIndex(x =>x.t.toLowerCase().includes(kw.toLowerCase()));
+ if(idx>0){const item = p.splice(idx,1)[0]; p.unshift(item)}
+ };
+ if(outcome==='growth') promote('Program');
+ else if(outcome==='meaningful') promote('Training');
+ else if(outcome==='valued') promote('Business Development');
+ return p.slice(0,5);
+}
+
+// ============================================================
+// WHERE YOU ARE — personalized narrative
+// ============================================================
+function whereYouAre(typeKey, a){
+ const c = parseInt(a.confidence_score)||5;
+ const conf = c<=3?'low':c<=6?'mid':'high';
+ const empLabels = {
+ employed_changing:"currently employed full-time",
+ unemployed_searching:"actively in job search mode",
+ unemployed_figuring:"taking time to figure out your next move",
+ freelance:"currently doing contract or freelance work",
+ student:"early in your career or just starting out"
+ };
+ const e = empLabels[a.employment_status] || "navigating your career";
+ const N = {
+ explorer:{
+ low:`You're ${e}, and honestly, the low confidence you're feeling right now makes complete sense. You haven't committed to the wrong thing — you just haven't found the right thing yet. That's not a character flaw. That's discernment.`,
+ mid:`You're ${e}, sitting in that in-between space where things could go a few different directions. You have more direction than you're giving yourself credit for — but you need a cleaner signal before you commit.`,
+ high:`You're ${e} with solid self-awareness about where you are. The fact that you have confidence even in an uncertain moment tells you something important: you trust your own judgment. Now let's use it.`
+ },
+ builder:{
+ low:`You're ${e}, and the gap between where you are and where you want to be is what's driving your confidence down. That gap is real — but it's also measurable. Measurable gaps have solutions.`,
+ mid:`You're ${e} with a reasonable sense of where you're headed. What you need now isn't motivation — it's a plan. A specific, sequenced plan that closes the distance between today and your goal.`,
+ high:`You're ${e} and you know exactly what you want. Your confidence reflects the clarity of your vision. Now it's about converting that clarity into the credentials, portfolio, and positioning that make it real.`
+ },
+ pivot:{
+ low:`You're ${e}, and the low confidence you're experiencing is probably tied to stepping away from something familiar. That's normal. Pivots feel uncertain before they feel right.`,
+ mid:`You're ${e} and you can see where you're going — you're just not sure how to connect the dots from here to there. That's the exact problem a well-crafted pivot narrative solves.`,
+ high:`You're ${e} and you're ready. Your confidence tells you that the decision to change direction isn't doubt — it's clarity. Now it's about executing the transition with intention.`
+ },
+ accelerator:{
+ low:`You're ${e}, and the low confidence might seem surprising given your experience — but it's not. Being invisible in a market that doesn't understand your value is demoralizing. The issue isn't your capability. It's your positioning.`,
+ mid:`You're ${e} and you know you have more to offer than your current situation reflects. You're right. What you're building now isn't new skills — it's the framing and visibility to match what you already bring.`,
+ high:`You're ${e} and you know your value. That confidence is earned. Now the goal is making sure the market sees what you already know: that your track record speaks for itself when it's framed correctly.`
+ },
+ realigner:{
+ low:`You're ${e}, and the low confidence you're feeling is often what Realignment looks like from the inside. The work you've done was real. The person you've become is real. What's not working is the fit — and fit is fixable.`,
+ mid:`You're ${e} and you can sense that you're on the edge of something. The old path doesn't fit anymore, but the new one isn't fully clear yet. You're not confused — you're in transition.`,
+ high:`You're ${e} and you've already done the hard internal work: you know something needs to change. That clarity about what you no longer want is just as valuable as knowing what you do want.`
+ }
+ };
+ return N[typeKey][conf];
+}
+
+// ============================================================
+// STATE & SCREEN MANAGEMENT
+// ============================================================
+let currentQ = 0;
+const answers = {};
+
+function showScreen(id){
+ document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));
+ document.getElementById('screen-'+id).classList.add('active');
+ window.scrollTo(0,0);
+}
+
+function startAssessment(){
+ currentQ = 0;
+ for(const k in answers) delete answers[k];
+ showScreen('questions');
+ renderQuestion();
+}
+
+// Cross-page deep link: when other pages send users to `index.html#start` via the
+// "Start Free →" CTA, auto-open the quiz on arrival.
+(function(){
+  function maybeAutoStart(){
+    var h = (window.location.hash || '').toLowerCase();
+    if (h === '#start' || h === '#quiz') {
+      // Defer to next tick so renderQuestion() finds its DOM nodes
+      setTimeout(function(){ try { startAssessment(); } catch(e) {} }, 0);
+    }
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', maybeAutoStart);
+  } else {
+    maybeAutoStart();
+  }
+  window.addEventListener('hashchange', maybeAutoStart);
+})();
+
+function startOver(){
+ currentQ = 0;
+ for(const k in answers) delete answers[k];
+ showScreen('welcome');
+}
+
+// ============================================================
+// QUESTION RENDERING
+// ============================================================
+function renderQuestion(){
+ const q = QUESTIONS[currentQ];
+ const card = document.getElementById('q-card');
+ document.getElementById('q-counter').textContent = `Question ${currentQ+1} of ${QUESTIONS.length}`;
+ document.getElementById('q-bar').style.width = Math.round((currentQ+1)/QUESTIONS.length*100)+'%';
+ document.getElementById('btn-back').style.visibility = currentQ===0 ? 'hidden' : 'visible';
+
+ let html = `<div class="q-label">Question ${String(currentQ+1).padStart(2,'0')}</div>
+ <div class="q-text">${q.q}</div>
+ <div class="q-hint">${q.hint}</div>`;
+
+ if(q.type === 'slider'){
+ const cur = answers[q.key] !== undefined ? answers[q.key] : q.def;
+ html += `<div class="slider-wrap">
+ <div class="slider-val" id="slider-val">${cur}</div>
+ <div class="slider-sub" id="slider-sub">${sliderFeedback(cur)}</div>
+ <div class="slider-labels"><span>Lost</span><span>Clear</span></div>
+ <input type="range" min="${q.min}" max="${q.max}" value="${cur}" oninput="onSlider(this.value)">
+ </div>`;
+ card.innerHTML = html;
+ answers[q.key] = cur;
+ setContinueState(true);
+ } else {
+ html += `<div class="options">${q.options.map(o=>{
+ const sel = answers[q.key]===o.v ? ' sel' : '';
+ return `<button class="opt${sel}" onclick="selectOption('${q.key}','${o.v}')">
+ <div class="opt-circle"></div>
+ <span>${o.l}</span>
+ </button>`;
+ }).join('')}</div>
+ <div class="ack${answers[q.key]?' show':''}" id="ack">
+ 
+ <span id="ack-text">${answers[q.key] ? q.acks[answers[q.key]] : ''}</span>
+ </div>`;
+ card.innerHTML = html;
+ setContinueState(!!answers[q.key]);
+ }
+}
+
+function selectOption(key, val){
+ answers[key] = val;
+ const q = QUESTIONS[currentQ];
+ document.querySelectorAll('.opt').forEach((btn,i)=>{
+ btn.classList.toggle('sel', q.options[i].v === val);
+ });
+ const ack = document.getElementById('ack');
+ document.getElementById('ack-text').textContent = q.acks[val];
+ ack.classList.add('show');
+ setContinueState(true);
+}
+
+function onSlider(val){
+ const q = QUESTIONS[currentQ];
+ answers[q.key] = parseInt(val);
+ document.getElementById('slider-val').textContent = val;
+ document.getElementById('slider-sub').textContent = sliderFeedback(parseInt(val));
+}
+
+function setContinueState(enabled){
+ const btn = document.getElementById('btn-cont');
+ btn.disabled = !enabled;
+}
+
+function nextQ(){
+ if(currentQ < QUESTIONS.length-1){
+ currentQ++;
+ renderQuestion();
+ } else {
+ showScreen('results');
+ try {
+  renderResults();
+ } catch(err){
+  document.getElementById('results-body').innerHTML =
+   '<div style="padding:48px 32px;color:#fff;text-align:center"><h2 style="font-family:serif;font-size:22px;margin-bottom:12px">Something went wrong</h2><p style="color:rgba(255,255,255,0.6);font-size:14px;margin-bottom:20px">'+err.message+'</p><button onclick="startOver()" style="background:#C8198A;color:#fff;border:none;padding:12px 24px;border-radius:8px;font-size:14px;cursor:pointer">Start Over</button></div>';
+  console.error('renderResults failed:', err);
+ }
+ window.scrollTo({top:0,behavior:'instant'});
+ }
+}
+
+function prevQ(){
+ if(currentQ >0){
+ currentQ--;
+ renderQuestion();
+ }
+}
+
+// ============================================================
+// RESULTS RENDERING
+// ============================================================
+let _exportData = {};
+
+function renderResults(){
+ const typeKey = scoreAnswers(answers);
+ const T = TYPES[typeKey];
+ const gaps = resolveGaps(typeKey, answers.primary_blocker);
+ const paths = resolvePaths(typeKey, answers.desired_outcome, answers.field);
+ const where = whereYouAre(typeKey, answers);
+ const ctx = getPersonalizedContext(answers);
+
+ // Merge context extras
+ const allMoves = [...T.moves, ...ctx.extraMoves];
+ const allGaps = ctx.extraGap ? [ctx.extraGap, ...gaps].slice(0,4) : gaps;
+ const finalStmt = T.stmt + (ctx.statementSuffix || '');
+
+ // Store for export
+ _exportData = { typeKey, T, gaps: allGaps, paths, where, ctx, allMoves, finalStmt };
+
+ // GA4: quiz completion is the primary top-of-funnel lead event.
+ try {
+   if (typeof gtag === 'function') {
+     gtag('event', 'generate_lead', {
+       event_category: 'quiz',
+       event_label: 'career_clarity_quiz_completed',
+       career_type: typeKey,
+       value: 1
+     });
+   }
+ } catch(e) { /* never block render on analytics */ }
+
+ // WCAG 2.1 AA — Focus management for screen readers.
+ // After results render, move keyboard focus to the results region so AT users
+ // hear the new content announced. The aria-live region also announces changes.
+ setTimeout(function(){
+   try {
+     var el = document.getElementById('screen-results');
+     if (el) el.focus({ preventScroll: false });
+   } catch(e) {}
+ }, 60);
+
+ const html = `
+ <div class="r-hero">
+ <div class="r-icon">${T.icon}</div>
+ <div class="r-chip">Your Career Identity</div>
+ <h1>${T.name}</h1>
+ <div class="r-tag">"${T.tag}"</div>
+ <div class="r-desc">${T.desc}</div>
+ </div>
+
+ <div class="section">
+ <div class="s-label">Section 01 — Where You Are Right Now</div>
+ <h2>Your current snapshot</h2>
+ <p>${where}</p>
+ </div>
+
+ ${ctx.situationNote ? `<div class="section" style="background:rgba(125,42,184,0.06);border-radius:12px;padding:24px;border-left:3px solid #7D2AB8">
+ <div class="s-label" style="color:#7D2AB8">Your Specific Situation</div>
+ <h2 style="margin-bottom:10px">What your results have to account for</h2>
+ <p style="line-height:1.75">${ctx.situationNote}</p>
+ </div>` : ''}
+
+ <div class="section">
+ <div class="s-label">Section 02 — What May Be Missing</div>
+ <h2>Your priority gap areas</h2>
+ <div class="gaps">
+ ${allGaps.map((g,i)=>`<div class="gap">
+ <div class="gap-n">${String(i+1).padStart(2,'0')}</div>
+ <div><div class="gap-t">${g.t}${i===0?' <span style="font-size:10px;color:var(--amber);font-weight:700;letter-spacing:1px;text-transform:uppercase">— top priority</span>':''}</div><div class="gap-d">${g.d}</div></div>
+ </div>`).join('')}
+ </div>
+ </div>
+
+ <div class="section">
+ <div class="s-label">Section 03 — Your Next Moves</div>
+ <h2>Your top 3 moves this week and next</h2>
+ <div class="moves">
+ ${allMoves.slice(0,3).map((m,i)=>`<div class="move">
+ <div class="move-n">${i+1}</div>
+ <div class="move-t">${m}</div>
+ </div>`).join('')}
+ </div>
+ ${allMoves.length > 3 ? `<div style="margin-top:14px;padding:12px 14px;background:var(--purple-light);border-left:3px solid var(--purple);border-radius:0 8px 8px 0;font-size:13px;color:var(--muted);line-height:1.55"><strong style="color:var(--text)">${allMoves.length - 3} bonus move${allMoves.length - 3 === 1 ? '' : 's'}</strong> tailored to your specific situation are saved in your full report (download buttons below).</div>` : ''}
+ </div>
+
+ <div class="section">
+ <div class="s-label">Section 04 — Career Paths to Explore</div>
+ <h2>Roles that fit your profile</h2>
+ <div class="paths">
+ ${paths.map(p=>`<div class="path">
+ <div class="path-t">${p.t} <span class="path-b">Top Match</span></div>
+ <div class="path-r">${p.r}</div>
+ </div>`).join('')}
+ </div>
+ </div>
+
+ <div class="section">
+ <div class="s-label">Section 05 — Career Intelligence Statement</div>
+ <h2>Your shareable identity statement</h2>
+ <p style="margin-bottom:14px">Use this on LinkedIn, in cover letters, in networking conversations — anywhere you need to clearly position who you are right now.</p>
+ <div class="stmt">
+ <div class="stmt-t" id="stmt-text">"${finalStmt}"</div>
+ <div class="stmt-a">— Generated by TrajectIQ™ by Fustech Consulting</div>
+ <button class="btn-copy" id="btn-copy" onclick="copyStatement()">
+ <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+ <span id="copy-text">Copy to Clipboard</span>
+ </button>
+ </div>
+ </div>
+
+ <div class="encourage">
+ <p>${T.close}</p>
+ <div class="encourage-attr">— ${T.name}</div>
+ </div>
+
+ <div class="cta">
+ <h3>Want the full action plan?</h3>
+ <p>This snapshot is your starting point. The next step is a tailored roadmap to execute on it. <strong style="color:#6EE7B7">First-month 50% off active for 24 hours.</strong></p>
+ <button type="button" class="btn-cta" onclick="goToFullPlatform()">Continue to Full Platform
+ <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+ </button>
+ </div>
+
+ <div class="export-bar">
+ <div class="export-bar-label">Download Your Results</div>
+ <button class="btn-export btn-export-pdf" onclick="exportPDF()">
+ <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+ Export as PDF
+ </button>
+ <button class="btn-export btn-export-docx" onclick="exportDOCX()">
+ <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+ Export as Word Doc
+ </button>
+ <button class="btn-export btn-export-txt" onclick="exportTXT()">
+ <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="17" y1="10" x2="3" y2="10"/><line x1="21" y1="6" x2="3" y2="6"/><line x1="21" y1="14" x2="3" y2="14"/><line x1="17" y1="18" x2="3" y2="18"/></svg>
+ Export as Text
+ </button>
+ </div>
+
+ <div class="r-foot">
+ <strong>TrajectIQ™</strong> · Career Intelligence by Fustech Consulting<br>
+ <span style="font-size:11px;color:var(--light-txt);margin-top:6px;display:block">Patent Pending — U.S. Provisional Application No. 64/061,958 · Filed May 9, 2026</span>
+ </div>
+ `;
+ document.getElementById('results-body').innerHTML = html;
+}
+
+// ============================================================
+// COPY TO CLIPBOARD
+// ============================================================
+function copyStatement(){
+ const text = document.getElementById('stmt-text').textContent.replace(/^"|"$/g,'') + '\n\n— via TrajectIQ™ by Fustech Consulting';
+ const btn = document.getElementById('btn-copy');
+ const lbl = document.getElementById('copy-text');
+ const done = ()=>{
+ btn.classList.add('copied');
+ lbl.textContent = '✓ Copied';
+ setTimeout(()=>{
+ btn.classList.remove('copied');
+ lbl.textContent = 'Copy to Clipboard';
+ },2200);
+ };
+ if(navigator.clipboard){
+ navigator.clipboard.writeText(text).then(done).catch(()=>fallbackCopy(text,done));
+ } else {
+ fallbackCopy(text,done);
+ }
+}
+// ============================================================
+// EXPORT FUNCTIONS
+// ============================================================
+function buildTextContent(){
+ const {T, gaps, paths, where, ctx, allMoves, finalStmt} = _exportData;
+ const date = new Date().toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric'});
+ return `TRAJECTIQ™ CAREER INTELLIGENCE REPORT
+Generated by Fustech Consulting — ${date}
+Patent Pending — U.S. Provisional No. 64/061,958
+${'='.repeat(60)}
+
+YOUR CAREER IDENTITY: ${T.name}
+"${T.tag}"
+
+${T.desc}
+
+${'─'.repeat(60)}
+SECTION 01 — WHERE YOU ARE RIGHT NOW
+${'─'.repeat(60)}
+${where}
+
+${ctx && ctx.situationNote ? `${'─'.repeat(60)}
+YOUR SPECIFIC SITUATION
+${'─'.repeat(60)}
+${ctx.situationNote}
+
+` : ''}${'─'.repeat(60)}
+SECTION 02 — YOUR PRIORITY GAP AREAS
+${'─'.repeat(60)}
+${gaps.map((g,i)=>`${i+1}. ${g.t}${i===0?' [TOP PRIORITY]':''}\n   ${g.d}`).join('\n\n')}
+
+${'─'.repeat(60)}
+SECTION 03 — YOUR NEXT MOVES
+${'─'.repeat(60)}
+${(allMoves||T.moves).map((m,i)=>`${i+1}. ${m}`).join('\n\n')}
+
+${'─'.repeat(60)}
+SECTION 04 — CAREER PATHS THAT FIT YOUR PROFILE
+${'─'.repeat(60)}
+${paths.map((p,i)=>`${i+1}. ${p.t}\n   ${p.r}`).join('\n\n')}
+
+${'─'.repeat(60)}
+SECTION 05 — YOUR CAREER INTELLIGENCE STATEMENT
+${'─'.repeat(60)}
+"${finalStmt || T.stmt}"
+
+— Generated by TrajectIQ™ by Fustech Consulting
+
+${'='.repeat(60)}
+© Fustech Consulting, LLC. All Rights Reserved.
+TrajectIQ™ is proprietary software. Patent Pending.
+`;
+}
+
+function exportTXT(){
+ const content = buildTextContent();
+ const blob = new Blob([content], {type:'text/plain'});
+ const a = document.createElement('a');
+ a.href = URL.createObjectURL(blob);
+ a.download = 'TrajectIQ_Career_Report.txt';
+ a.click();
+}
+
+function exportPDF(){
+ try {
+ const {jsPDF} = window.jspdf;
+ const doc = new jsPDF({orientation:'portrait', unit:'mm', format:'letter'});
+ const {T, gaps, paths, where, allMoves, finalStmt, ctx} = _exportData;
+ const date = new Date().toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric'});
+ const pageW = doc.internal.pageSize.getWidth();
+ const margin = 18;
+ const maxW = pageW - margin * 2;
+ let y = 20;
+
+ // Line height: 1pt = 0.352778mm, use 1.55x for breathing room
+ const lh = (size) => size * 0.352778 * 1.55;
+
+ const newPage = () => { doc.addPage(); y = 20; };
+
+ const write = (text, size, style, color, indent) => {
+   size = size || 10; style = style || 'normal'; color = color || [55,55,65]; indent = indent || 0;
+   doc.setFontSize(size);
+   doc.setFont('helvetica', style);
+   doc.setTextColor(color[0], color[1], color[2]);
+   const lines = doc.splitTextToSize(String(text), maxW - indent);
+   for(let i=0;i<lines.length;i++){
+     if(y > 268){ newPage(); }
+     doc.text(lines[i], margin + indent, y);
+     y += lh(size);
+   }
+   y += lh(size) * 0.25;
+ };
+
+ const section = (label, title) => {
+   if(y > 240){ newPage(); }
+   y += lh(10);
+   doc.setFillColor(242, 240, 252);
+   const labelH = lh(8) + lh(8)*0.25 + 2;
+   doc.rect(margin, y - lh(8)*0.8, maxW, labelH, 'F');
+   doc.setFontSize(8); doc.setFont('helvetica','bold'); doc.setTextColor(125,42,184);
+   doc.text(label, margin + 2, y);
+   y += labelH;
+   doc.setFontSize(13); doc.setFont('helvetica','bold'); doc.setTextColor(18,12,30);
+   doc.text(title, margin, y);
+   y += lh(13) + lh(10)*0.3;
+ };
+
+ // ── Header bar ──────────────────────────
+ doc.setFillColor(125,42,184);
+ doc.rect(0,0,pageW,26,'F');
+ doc.setFontSize(16); doc.setFont('helvetica','bold'); doc.setTextColor(255,255,255);
+ doc.text('TrajectIQ', margin, 12);
+ doc.setFontSize(8); doc.setFont('helvetica','normal');
+ doc.text('Career Intelligence Report  |  Fustech Consulting, LLC  |  ' + date, margin, 20);
+ y = 36;
+
+ // ── Identity ────────────────────────────
+ doc.setFontSize(22); doc.setFont('helvetica','bold'); doc.setTextColor(125,42,184);
+ doc.text(T.name, margin, y);
+ y += lh(22);
+ doc.setFontSize(11); doc.setFont('helvetica','italic'); doc.setTextColor(120,100,140);
+ const tagLines = doc.splitTextToSize('"'+T.tag+'"', maxW);
+ tagLines.forEach(l=>{ doc.text(l,margin,y); y+=lh(11); });
+ y += lh(10)*0.5;
+ write(T.desc, 10, 'normal', [65,60,80]);
+ y += lh(10)*0.5;
+
+ // ── Snapshot ────────────────────────────
+ section('SECTION 01 — WHERE YOU ARE RIGHT NOW', 'Your current snapshot');
+ write(where, 10, 'normal', [65,60,80]);
+
+ // ── Your Situation (if present) ─────────
+ if(ctx && ctx.situationNote){
+  y += lh(10)*0.3;
+  doc.setFillColor(248,244,255);
+  const noteLines = doc.splitTextToSize(ctx.situationNote, maxW-4);
+  const noteH = noteLines.length * lh(9.5) + lh(9.5);
+  if(y + noteH > 268) newPage();
+  doc.rect(margin, y - lh(9.5)*0.7, maxW, noteH + lh(9.5)*0.5, 'F');
+  doc.setFontSize(7); doc.setFont('helvetica','bold'); doc.setTextColor(125,42,184);
+  doc.text('YOUR SPECIFIC SITUATION', margin+2, y);
+  y += lh(7) + 1;
+  doc.setFontSize(9.5); doc.setFont('helvetica','normal'); doc.setTextColor(50,40,70);
+  noteLines.forEach(l=>{ if(y>268)newPage(); doc.text(l,margin+2,y); y+=lh(9.5); });
+  y += lh(9.5)*0.5;
+ }
+
+ // ── Gaps ────────────────────────────────
+ section('SECTION 02 — PRIORITY GAP AREAS', 'What may be missing');
+ gaps.forEach((g,i) => {
+  write((i+1)+'. '+g.t+(i===0?' [TOP PRIORITY]':''), 10, 'bold', [30,25,55]);
+  write(g.d, 9.5, 'normal', [80,75,100], 5);
+  y += lh(9)*0.2;
+ });
+
+ // ── Moves ───────────────────────────────
+ section('SECTION 03 — YOUR NEXT MOVES', 'What to do this week and next');
+ const movesToShow = allMoves || T.moves;
+ movesToShow.forEach((m,i) => {
+  write((i+1)+'.  '+m, 10, 'normal', [55,50,75]);
+  y += lh(9)*0.2;
+ });
+
+ // ── Paths ───────────────────────────────
+ section('SECTION 04 — CAREER PATHS', 'Roles that fit your profile');
+ paths.forEach((p,i) => {
+  write((i+1)+'. '+p.t+(i===0?' — Top Match':''), 10, 'bold', [30,25,55]);
+  write(p.r, 9.5, 'normal', [80,75,100], 5);
+  y += lh(9)*0.2;
+ });
+
+ // ── Statement ───────────────────────────
+ section('SECTION 05 — CAREER INTELLIGENCE STATEMENT', 'Your shareable identity statement');
+ write('Use this on LinkedIn, in cover letters, and in every networking conversation.', 9, 'normal', [100,95,120]);
+ y += lh(9)*0.3;
+ const stmtTxt = '"'+(finalStmt||T.stmt)+'"';
+ const stmtLines = doc.splitTextToSize(stmtTxt, maxW-8);
+ const stmtH = stmtLines.length * lh(10.5) + lh(10)*1.2;
+ if(y + stmtH > 268) newPage();
+ doc.setFillColor(20,14,42);
+ doc.rect(margin, y - lh(10.5)*0.8, maxW, stmtH, 'F');
+ doc.setFontSize(10.5); doc.setFont('helvetica','italic'); doc.setTextColor(255,255,255);
+ stmtLines.forEach(l=>{ doc.text(l,margin+4,y); y+=lh(10.5); });
+ y += lh(10)*0.8;
+ doc.setFontSize(8); doc.setFont('helvetica','normal'); doc.setTextColor(160,150,180);
+ doc.text('— Generated by TrajectIQ by Fustech Consulting', margin, y);
+ y += lh(8)*2;
+
+ // ── Page footers ────────────────────────
+ const pageCount = doc.internal.getNumberOfPages();
+ for(let i=1;i<=pageCount;i++){
+  doc.setPage(i);
+  doc.setFontSize(7.5); doc.setTextColor(180,175,195);
+  doc.text('(c) Fustech Consulting, LLC  |  TrajectIQ  |  Patent Pending  |  Page '+i+' of '+pageCount, margin, 274);
+ }
+
+ doc.save('TrajectIQ_Career_Report.pdf');
+ } catch(err){ alert('PDF export error: '+err.message); console.error(err); }
+}
+
+function exportDOCX(){
+ try {
+ const {T, gaps, paths, where, allMoves, finalStmt, ctx} = _exportData;
+ const date = new Date().toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric'});
+ const movesToShow = allMoves || T.moves;
+
+ const html = `<!DOCTYPE html><html><head><meta charset="UTF-8"><title>TrajectIQ Career Report</title></head><body style="font-family:Calibri,Arial,sans-serif;font-size:11pt;color:#1A1230;margin:0;padding:0">
+
+<p style="font-size:9pt;color:#888888;margin:0 0 4pt 0">TrajectIQ Career Intelligence Report &bull; ${date} &bull; Fustech Consulting, LLC</p>
+<p style="font-size:9pt;color:#888888;margin:0 0 16pt 0">Patent Pending &mdash; U.S. Provisional No. 64/061,958</p>
+
+<h1 style="font-size:22pt;color:#7D2AB8;margin:0 0 4pt 0">${T.name}</h1>
+<p style="font-size:12pt;color:#888888;font-style:italic;margin:0 0 8pt 0">&ldquo;${T.tag}&rdquo;</p>
+<p style="font-size:11pt;color:#444444;line-height:1.6;margin:0 0 16pt 0">${T.desc}</p>
+
+<p style="font-size:8pt;font-weight:bold;color:#7D2AB8;background-color:#F0EEFB;padding:4pt 6pt;margin:0 0 2pt 0">SECTION 01 &mdash; WHERE YOU ARE RIGHT NOW</p>
+<h2 style="font-size:14pt;color:#1A1230;margin:0 0 6pt 0">Your Current Snapshot</h2>
+<p style="font-size:11pt;color:#444444;line-height:1.6;margin:0 0 16pt 0">${where}</p>
+
+${ctx && ctx.situationNote ? `<p style="font-size:8pt;font-weight:bold;color:#7D2AB8;background-color:#F0EEFB;padding:4pt 6pt;margin:0 0 2pt 0">YOUR SPECIFIC SITUATION</p><p style="font-size:10pt;color:#333344;line-height:1.6;border-left:3pt solid #7D2AB8;padding-left:8pt;margin:0 0 16pt 0">${ctx.situationNote}</p>` : ''}
+
+<p style="font-size:8pt;font-weight:bold;color:#7D2AB8;background-color:#F0EEFB;padding:4pt 6pt;margin:0 0 2pt 0">SECTION 02 &mdash; PRIORITY GAP AREAS</p>
+<h2 style="font-size:14pt;color:#1A1230;margin:0 0 6pt 0">What May Be Missing</h2>
+${gaps.map((g,i)=>`<p style="font-size:11pt;font-weight:bold;color:#1A1230;margin:8pt 0 2pt 0">${i+1}. ${g.t}${i===0?' &mdash; TOP PRIORITY':''}</p><p style="font-size:10pt;color:#555566;line-height:1.55;margin:0 0 8pt 16pt">${g.d}</p>`).join('')}
+
+<p style="font-size:8pt;font-weight:bold;color:#7D2AB8;background-color:#F0EEFB;padding:4pt 6pt;margin:16pt 0 2pt 0">SECTION 03 &mdash; YOUR NEXT MOVES</p>
+<h2 style="font-size:14pt;color:#1A1230;margin:0 0 6pt 0">What To Do This Week and Next</h2>
+${movesToShow.map((m,i)=>`<p style="font-size:11pt;color:#222233;line-height:1.6;margin:0 0 8pt 0"><b>${i+1}.</b>&nbsp; ${m}</p>`).join('')}
+
+<p style="font-size:8pt;font-weight:bold;color:#7D2AB8;background-color:#F0EEFB;padding:4pt 6pt;margin:16pt 0 2pt 0">SECTION 04 &mdash; CAREER PATHS THAT FIT YOUR PROFILE</p>
+<h2 style="font-size:14pt;color:#1A1230;margin:0 0 6pt 0">Roles That Match You</h2>
+${paths.map((p,i)=>`<p style="font-size:11pt;font-weight:bold;color:#1A1230;margin:8pt 0 2pt 0">${i+1}. ${p.t}${i===0?' &mdash; Top Match':''}</p><p style="font-size:10pt;color:#555566;line-height:1.55;margin:0 0 8pt 16pt">${p.r}</p>`).join('')}
+
+<p style="font-size:8pt;font-weight:bold;color:#7D2AB8;background-color:#F0EEFB;padding:4pt 6pt;margin:16pt 0 2pt 0">SECTION 05 &mdash; CAREER INTELLIGENCE STATEMENT</p>
+<h2 style="font-size:14pt;color:#1A1230;margin:0 0 6pt 0">Your Shareable Identity Statement</h2>
+<p style="font-size:10pt;color:#666677;margin:0 0 10pt 0">Use this on LinkedIn, in cover letters, and in every networking conversation.</p>
+<p style="font-size:12pt;font-style:italic;color:#2D1650;line-height:1.7;border-left:4pt solid #7D2AB8;padding:8pt 12pt;margin:0 0 8pt 0">&ldquo;${finalStmt||T.stmt}&rdquo;</p>
+<p style="font-size:9pt;color:#888888;margin:0 0 32pt 0">&mdash; Generated by TrajectIQ by Fustech Consulting</p>
+
+<p style="font-size:8pt;color:#aaaaaa;border-top:1pt solid #eeeeee;padding-top:8pt;margin:0">&copy; Fustech Consulting, LLC. All Rights Reserved. TrajectIQ is proprietary software. Patent Pending.</p>
+<div style="position:fixed;bottom:8px;right:10px;font-family:monospace;font-size:11px;color:#C8198A;background:rgba(10,6,19,0.9);padding:4px 10px;border-radius:6px;border:1px solid rgba(200,25,138,0.4);z-index:9999;pointer-events:none;letter-spacing:.5px;font-weight:700">v38 · 2026-05-23</div>
+</body></html>`;
+
+ const converted = htmlDocx.asBlob(html);
+ const a = document.createElement('a');
+ a.href = URL.createObjectURL(converted);
+ a.download = 'TrajectIQ_Career_Report.docx';
+ a.click();
+ } catch(e){ alert('Word export error: '+e.message+'\nTry PDF or Text instead.'); console.error(e); }
+}
+
+function fallbackCopy(text,cb){
+ const ta = document.createElement('textarea');
+ ta.value = text; ta.style.position='fixed'; ta.style.opacity='0';
+ document.body.appendChild(ta); ta.select();
+ try{document.execCommand('copy'); cb();}catch(e){alert('Copy failed — please select and copy manually.');}
+ document.body.removeChild(ta);
+}
+
+
+// ============================================================
+// CROSS-PAGE NAVIGATION (Quiz <->Platform are separate files)
+// ============================================================
+function openPricing(){ showScreen('pricing'); }
+function goToWelcome(){ showScreen('welcome'); }
+function goToFullPlatform(){
+ // User finished the free 10-Q quiz. Stamp the timestamp so pricing.html can show
+ // the 24-hour first-month discount banner, then jump to the platform wizard.
+ // The `#wizard` hash is consumed by platform.html DOMContentLoaded to auto-open
+ // the wizard step instead of landing on the marketing screen.
+ try { localStorage.setItem('trajectiq_quiz_ts', String(Date.now())); } catch(e){}
+ window.location.href = 'platform.html#wizard';
+}
+function goToAbout(){
+ // Always show the welcome screen so the About section (in normal page flow) is reachable,
+ // then smooth-scroll to it. If we tried to jump from the quiz/results screen the
+ // About markup wouldn't be visible because only one .screen is active at a time.
+ showScreen('welcome');
+ // Wait a tick for the screen swap to render before scrolling.
+ setTimeout(function(){
+   var el = document.getElementById('about');
+   if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+ }, 80);
+}
+function toggleOuterFAQ(row){ row.classList.toggle('open'); }
+
+// ============================================================
+// LOCAL DATA RESET — used by "Start fresh" link and ?reset=1 URL param.
+// Wipes every localStorage key the v25 build creates. Does NOT touch
+// Supabase / auth session — those have their own logout flow.
+// ============================================================
+function clearTrajectIQData(){
+ var explicitKeys = ['trajectiq_quiz_ts','trajectiq_name','trajectiq_plan','ccProfile','tiq_founding_counted','tiq_founding_count'];
+ explicitKeys.forEach(function(k){ try { localStorage.removeItem(k); } catch(e){} });
+ // Sweep any future trajectiq_* / tiq_* / cc* keys we may add later.
+ for (var i = localStorage.length - 1; i >= 0; i--) {
+   var k = localStorage.key(i);
+   if (k && (k.indexOf('trajectiq_') === 0 || k.indexOf('tiq_') === 0 || k === 'ccProfile')) {
+     try { localStorage.removeItem(k); } catch(e){}
+   }
+ }
+}
+function confirmResetData(){
+ if (confirm('Clear all locally saved TrajectIQ data on this device?\n\nThis wipes any in-progress quiz responses, cached results, and the founding-member counter. Your account (if you have one) is not affected.')) {
+   clearTrajectIQData();
+   // Reload to a clean welcome screen with no query/hash hangover.
+   window.location.replace(window.location.pathname);
+ }
+}
+// URL-triggered reset: load index.html?reset=1 to wipe local data automatically.
+// Useful for cleaning up after a shared device or sending a "start over" link.
+(function(){
+ try {
+   var params = new URLSearchParams(window.location.search);
+   if (params.get('reset') === '1') {
+     clearTrajectIQData();
+     // Strip the query param so a refresh doesn't re-trigger the wipe.
+     window.history.replaceState({}, '', window.location.pathname + window.location.hash);
+   }
+ } catch(e) {}
+})();
+</script>
+
+<!-- PRICING SCREEN -->
+<div class="screen" id="screen-pricing">
+ <nav class="top-nav">
+ <div class="top-nav-brand" onclick="location.href='index.html'">
+  <a class='brand-link' href='/' style='text-decoration:none;color:inherit;display:inline-block'><div class="brand">TrajectIQ<span>™</span></div></a>
+ </div>
+ <div class="top-nav-links">
+  <a class='active' href='/'>Home</a>
+  <a href='/platform'>Platform</a>
+  <a href='/platform#tab-app'>Career Analyzer</a>
+  <a href='/platform#tab-gap_analysis'>Gap Analysis</a>
+  <a href='/pricing'>Pricing</a>
+  <a href='/platform#tab-about'>About</a>
+  <a href='/sample-report'>Sample Report</a>
+  <a href='/contact'>Contact</a>
+  <a href='/login'>Log In</a>
+ </div>
+ <button class="top-nav-cta" onclick="startAssessment()">Start Free →</button>
+</nav>
+
+ <section class="pricing-hero">
+ <div class="pricing-hero-eyebrow">TrajectIQ Pricing</div>
+ <h1>Start free. Upgrade when you're ready.</h1>
+ <p>The Career Clarity Quiz is 100% free, forever. Pro and Elite unlock the full diagnostic toolkit and 1:1 strategy review.</p>
+ </section>
+
+ <div class="pricing-wrap-outer">
+ <div class="pricing-grid-outer">
+
+ <!-- FREE TIER -->
+ <div class="tier-card-outer">
+ <div class="tier-name">Career Clarity Quiz <span class="tier-badge free">FREE</span></div>
+ <div class="tier-pitch">For anyone calibrating their next career move.</div>
+ <div class="tier-price">$0<small>/forever</small></div>
+ <div class="tier-billing">No credit card. No signup wall.</div>
+ <ul class="tier-features">
+ <li>10-question career identity assessment</li>
+ <li>Career type + personalized snapshot</li>
+ <li>Your top 3 next moves</li>
+ <li>5 recommended career paths</li>
+ <li>Shareable Career Intelligence Statement</li>
+ <li class="dim">Resume analyzer</li>
+ <li class="dim">Market intelligence report</li>
+ <li class="dim">Gap analysis (vs. a target JD)</li>
+ <li class="dim">1:1 strategy session</li>
+ </ul>
+ <button class="tier-cta free" onclick="startAssessment()">Start Free Quiz →</button>
+ </div>
+
+ <!-- PRO TIER (featured) -->
+ <div class="tier-card-outer featured">
+ <div class="tier-name">Pro <span class="tier-badge pro">PRO</span></div>
+ <div class="tier-pitch">For job seekers actively making a move.</div>
+ <div class="tier-price" data-price-tier="pro">$79<small>/mo</small></div>
+ <div class="tier-billing">Billed monthly. Cancel anytime.</div>
+ <div style="display:inline-block;background:rgba(16,185,129,0.18);border:1px solid rgba(16,185,129,0.4);color:#10b981;font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:3px 10px;border-radius:999px;margin-bottom:14px">Founding-member pricing</div>
+ <ul class="tier-features">
+ <li>Everything in Free</li>
+ <li>Profile Assessment (deep diagnostic)</li>
+ <li>Resume & LinkedIn analyzer</li>
+ <li>Market salary intelligence</li>
+ <li>Cross-industry transferability map</li>
+ <li>Gap Analyzer (dimension breakdown)</li>
+ <li>JD Matcher (alignment scoring)</li>
+ <li>🎯 Interview Prep (35+ questions, STAR framework)</li>
+ <li>Personalized action plan (PDF)</li>
+ <li>Monthly group strategy session</li>
+ </ul>
+ <button class="tier-cta pro" onclick="location.href='signup.html?plan=pro'">Upgrade to Pro</button>
+ </div>
+
+ <!-- ELITE TIER -->
+ <div class="tier-card-outer">
+ <div class="tier-name">Elite <span class="tier-badge elite">ELITE</span></div>
+ <div class="tier-pitch">For professionals making a strategic pivot or leadership move.</div>
+ <div class="tier-price" data-price-tier="elite">$149<small>/mo</small></div>
+ <div class="tier-billing">Includes monthly 1:1 strategy review.</div>
+ <ul class="tier-features">
+ <li>Everything in Pro</li>
+ <li>Investor / leadership network intel</li>
+ <li>60-minute 1:1 strategy session</li>
+ <li>Custom 90-day career roadmap</li>
+ <li>Resume + LinkedIn rewrite review</li>
+ <li>Priority email support (24h SLA)</li>
+ <li>Mock interview prep guide</li>
+ <li>Quarterly market update (1 year)</li>
+ </ul>
+ <button class="tier-cta elite" onclick="location.href='signup.html?plan=elite'">Subscribe to Elite</button>
+ <!-- TODO: This URL is mom's 60-min 1:1 strategy review (Elite-tier benefit). When mom sends the dedicated 15-min intro booking link, swap the href below. Label stays "free 15-min intro" either way. -->
+ <a class="tier-book-cta" href="https://bookings.cloud.microsoft/bookwithme/user/e9dd812883a4454194914a13c9cd3619%40FustechConsulting.com/meetingtype/9FWNbrtFmE22RZ3IdVj71g2?bookingcode=26ef2bb4-b583-43b6-b739-54a05de60642&anonymous&ismsaljsauthenabled" target="_blank" rel="noopener">📅 Book a free 30-min intro →</a>
+ </div>
+
+ </div>
+
+ <div class="compare-section">
+ <h3 class="compare-title">Compare everything, side by side</h3>
+ <table class="compare-table">
+ <thead>
+ <tr>
+ <th>Feature</th>
+ <th class="center">Free</th>
+ <th class="center">Pro</th>
+ <th class="center">Elite</th>
+ </tr>
+ </thead>
+ <tbody>
+ <tr><td class="feat">10-Q career identity assessment</td><td class="center"><span class="compare-yes">✓</span></td><td class="center"><span class="compare-yes">✓</span></td><td class="center"><span class="compare-yes">✓</span></td></tr>
+ <tr><td class="feat">Career type + snapshot</td><td class="center"><span class="compare-yes">✓</span></td><td class="center"><span class="compare-yes">✓</span></td><td class="center"><span class="compare-yes">✓</span></td></tr>
+ <tr><td class="feat">Top 3 next moves</td><td class="center"><span class="compare-yes">✓</span></td><td class="center"><span class="compare-yes">✓</span></td><td class="center"><span class="compare-yes">✓</span></td></tr>
+ <tr><td class="feat">Career Intelligence Statement</td><td class="center"><span class="compare-yes">✓</span></td><td class="center"><span class="compare-yes">✓</span></td><td class="center"><span class="compare-yes">✓</span></td></tr>
+ <tr><td class="feat">Profile Assessment (deep diagnostic)</td><td class="center"><span class="compare-no">—</span></td><td class="center"><span class="compare-yes">✓</span></td><td class="center"><span class="compare-yes">✓</span></td></tr>
+ <tr><td class="feat">Resume &amp; LinkedIn analyzer (+ATS score)</td><td class="center"><span class="compare-no">—</span></td><td class="center"><span class="compare-yes">✓</span></td><td class="center"><span class="compare-yes">✓</span></td></tr>
+ <tr><td class="feat">Market intelligence + salary</td><td class="center"><span class="compare-no">—</span></td><td class="center"><span class="compare-yes">✓</span></td><td class="center"><span class="compare-yes">✓</span></td></tr>
+ <tr><td class="feat">Cross-industry transferability map</td><td class="center"><span class="compare-no">—</span></td><td class="center"><span class="compare-yes">✓</span></td><td class="center"><span class="compare-yes">✓</span></td></tr>
+ <tr><td class="feat">Gap Analyzer (vs. JD)</td><td class="center"><span class="compare-no">—</span></td><td class="center"><span class="compare-yes">✓</span></td><td class="center"><span class="compare-yes">✓</span></td></tr>
+ <tr><td class="feat">JD Matcher (alignment scoring)</td><td class="center"><span class="compare-no">—</span></td><td class="center"><span class="compare-yes">✓</span></td><td class="center"><span class="compare-yes">✓</span></td></tr>
+ <tr><td class="feat">🎯 Interview Prep (35+ questions)</td><td class="center"><span class="compare-no">—</span></td><td class="center"><span class="compare-yes">✓</span></td><td class="center"><span class="compare-yes">✓</span></td></tr>
+ <tr><td class="feat">Action plan PDF export</td><td class="center"><span class="compare-no">—</span></td><td class="center"><span class="compare-yes">✓</span></td><td class="center"><span class="compare-yes">✓</span></td></tr>
+ <tr><td class="feat">Monthly group strategy session</td><td class="center"><span class="compare-no">—</span></td><td class="center"><span class="compare-yes">✓</span></td><td class="center"><span class="compare-yes">✓</span></td></tr>
+ <tr><td class="feat">Investor / leadership network intel</td><td class="center"><span class="compare-no">—</span></td><td class="center"><span class="compare-no">—</span></td><td class="center"><span class="compare-yes">✓</span></td></tr>
+ <tr><td class="feat">60-min 1:1 strategy session</td><td class="center"><span class="compare-no">—</span></td><td class="center"><span class="compare-no">—</span></td><td class="center"><span class="compare-yes">✓</span></td></tr>
+ <tr><td class="feat">Custom 90-day roadmap</td><td class="center"><span class="compare-no">—</span></td><td class="center"><span class="compare-no">—</span></td><td class="center"><span class="compare-yes">✓</span></td></tr>
+ <tr><td class="feat">Resume rewrite review</td><td class="center"><span class="compare-no">—</span></td><td class="center"><span class="compare-no">—</span></td><td class="center"><span class="compare-yes">✓</span></td></tr>
+ <tr><td class="feat">Priority support (24h SLA)</td><td class="center"><span class="compare-no">—</span></td><td class="center"><span class="compare-no">—</span></td><td class="center"><span class="compare-yes">✓</span></td></tr>
+ <tr><td class="feat">Quarterly market updates (1 yr)</td><td class="center"><span class="compare-no">—</span></td><td class="center"><span class="compare-no">—</span></td><td class="center"><span class="compare-yes">✓</span></td></tr>
+ </tbody>
+ </table>
+ </div>
+
+ <div class="outer-faq">
+ <h3>Frequently asked questions</h3>
+ <div class="outer-faq-row" onclick="toggleOuterFAQ(this)">
+ <div class="outer-faq-q">Is the Career Clarity Quiz actually free?</div>
+ <div class="outer-faq-a"><div class="outer-faq-a-inner">Yes. The 10-question assessment, your career type, top 3 moves, recommended paths, and shareable Career Intelligence Statement are 100% free, forever — no credit card, no signup wall, no upsell trick. You only pay if you want the deeper diagnostic tools (Pro) or the monthly 1:1 strategy review (Elite).</div></div>
+ </div>
+ <div class="outer-faq-row" onclick="toggleOuterFAQ(this)">
+ <div class="outer-faq-q">What's the difference between Pro and Elite?</div>
+ <div class="outer-faq-a"><div class="outer-faq-a-inner">Pro is the full self-service diagnostic toolkit — Profile Assessment, Resume Optimizer, Market Intelligence, Cross-Industry Mapper, Gap Analyzer, JD Matcher, Interview Prep, and a monthly group strategy session. Elite adds Investor Network Intel, a monthly 1:1 strategy review, priority support, and quarterly market briefings — for professionals who want a real human partner in their move.</div></div>
+ </div>
+ <div class="outer-faq-row" onclick="toggleOuterFAQ(this)">
+ <div class="outer-faq-q">How does billing work?</div>
+ <div class="outer-faq-a"><div class="outer-faq-a-inner">Pro and Elite are month-to-month subscriptions billed via PayPal. No long-term contract, no cancellation fees, cancel anytime from your dashboard. If the PayPal button isn't loading, use the "Subscribe via email" option on the pricing page and we'll send a checkout link within 24h.</div></div>
+ </div>
+ <div class="outer-faq-row" onclick="toggleOuterFAQ(this)">
+ <div class="outer-faq-q">What's your refund policy?</div>
+ <div class="outer-faq-a"><div class="outer-faq-a-inner">14-day money-back guarantee on Pro and Elite. If you don't get value from the platform, email support and we'll refund you — no questions, no hoops.</div></div>
+ </div>
+ <div class="outer-faq-row" onclick="toggleOuterFAQ(this)">
+ <div class="outer-faq-q">Can I upgrade from Pro to Elite later?</div>
+ <div class="outer-faq-a"><div class="outer-faq-a-inner">Yes. You'll only pay the price difference between Pro and Elite for the rest of your billing cycle — never the full Elite price. Upgrade from your dashboard anytime.</div></div>
+ </div>
+ <div class="outer-faq-row" onclick="toggleOuterFAQ(this)">
+ <div class="outer-faq-q">Who's behind TrajectIQ?</div>
+ <div class="outer-faq-a"><div class="outer-faq-a-inner">TrajectIQ is built by Fustech Consulting, LLC, with 20+ years of executive talent strategy experience. Patent Pending — U.S. Provisional Application No. 64/061,958.</div></div>
+ </div>
+ <div class="outer-faq-row" onclick="toggleOuterFAQ(this)">
+ <div class="outer-faq-q">Is my data private?</div>
+ <div class="outer-faq-a"><div class="outer-faq-a-inner">Your responses and uploads are used to generate your personalized report — that's it. We don't sell your data, we don't share it with recruiters, and we never email you without consent.</div></div>
+ </div>
+ </div>
+
+ </div>
+</div>
+</body>
+</html>
